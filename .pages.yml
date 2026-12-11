@@ -58,6 +58,7 @@ content:
         fields:
           - { name: articleInitialCount, label: Số bài báo trang chủ, type: number }
           - { name: socialInitialCount, label: Số video trang chủ, type: number }
+          - { name: showStats, label: Hiển thị thanh thống kê tự động, type: boolean }
       - name: footer
         label: Footer
         type: object
