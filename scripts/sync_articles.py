@@ -18,7 +18,7 @@ def load(p,d):
     except (OSError,json.JSONDecodeError):return d
 
 def clean(x):
-    return re.sub(r"\\s+"," ",x or "").strip()
+    return re.sub(r"\s+"," ",x or "").strip()
 
 def absolute(h,b):
     u=urljoin(b,h or "")
@@ -105,7 +105,7 @@ def metadata(item):
         if date:
             try:date=datetime.fromisoformat(date.replace("Z","+00:00")).strftime("%Y-%m-%d")
             except ValueError:
-                m=re.search(r"(\\d{1,2})/(\\d{1,2})/(\\d{4})",date)
+                m=re.search(r"(\d{1,2})/(\d{1,2})/(\d{4})",date)
                 if m:date=f"{m.group(3)}-{int(m.group(2)):02d}-{int(m.group(1)):02d}"
         remote=urljoin(url,image) if image else ""
         local=local_image(remote,url)
@@ -148,7 +148,7 @@ def main():
             migrated["image"]=local_image(migrated["image"],migrated.get("url",""))
         results.append(migrated)
     results.sort(key=lambda x:x.get("date") or "",reverse=True)
-    OUT.write_text(json.dumps(results,ensure_ascii=False,indent=2)+"\\n",encoding="utf-8")
+    OUT.write_text(json.dumps(results,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
     print("Đã ghi",len(results),"bài; ảnh tải về:",sum(1 for x in results if str(x.get("image","")).startswith("assets/articles/")))
 
 if __name__=="__main__":
