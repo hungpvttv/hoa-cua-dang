@@ -1,16 +1,16 @@
 {
   "header": {
-    "logo": "https://raw.githubusercontent.com/hungpvttv/80-nam-ngay-toan-quoc-khang-chien/main/assets/logo-chuan-01.png",
-    "showNavigation": true
+    "logo": "assets/logo-chuan-01.png",
+    "showNavigation": false
   },
   "hero": {
-    "desktopBanner": "assets/Hero_Image_PC.jpg",
-    "mobileBanner": "assets/Hero_Image_Mobile.jpg"
+    "desktopBanner": "assets/hero-image-pc.jpg",
+    "mobileBanner": "assets/hero-image-mobile.jpg"
   },
   "seo": {
     "title": "Hoa của Đảng | Báo và Phát thanh, Truyền hình Thanh Hóa",
-    "description": "Chuyên trang Hoa của Đảng – những bài viết, hình ảnh và tác phẩm truyền thông của Báo và Phát thanh, Truyền hình Thanh Hóa.",
-    "ogImage": "assets/Thumbnail.jpg",
+    "description": "Trang \"Hoa của Đảng\" tổng hợp những bài viết, hình ảnh và video của Báo và Phát thanh, Truyền hình Thanh Hóa.",
+    "ogImage": "assets/thumbnail.jpg",
     "canonicalUrl": "https://hungpvttv.github.io/hoa-cua-dang/"
   },
   "articles": {
@@ -22,7 +22,7 @@
     "socialInitialCount": 6
   },
   "footer": {
-    "description": "Chuyên trang Hoa của Đảng do Báo và Phát thanh, Truyền hình Thanh Hóa thực hiện.",
+    "description": "Trang tổng hợp \"Hoa của Đảng\" do Báo và Phát thanh, Truyền hình Thanh Hóa thực hiện.",
     "copyright": "© 2026 · Bản quyền thuộc Báo và Phát thanh, Truyền hình Thanh Hóa."
   }
 }
