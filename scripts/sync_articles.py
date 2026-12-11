@@ -34,7 +34,7 @@ def local_image(image_url,article_url=""):
     key=hashlib.sha256(image_url.encode("utf-8")).hexdigest()[:20]
     IMAGE_DIR.mkdir(parents=True,exist_ok=True)
     # Reuse an already downloaded copy; avoid downloading the same image every five minutes.
-    for ext in (".webp",".jpg",".jpeg",".png",".gif"):
+    for ext in (".webp",".jpg",".jpeg",".png",".gif",".avif"):
         candidate=IMAGE_DIR/(key+ext)
         if candidate.is_file() and candidate.stat().st_size>500:return "assets/articles/"+candidate.name
     try:
