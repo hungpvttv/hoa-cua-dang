@@ -66,24 +66,80 @@ def local_image(image_url,article_url=""):
         return ""
 
 def get_links(url):
+    r=S.get(url,timeout=30)
+    r.raise_for_status()
+    soup=BeautifulSoup(r.text,"html.parser")
+
+    # Candidate cards must be article links with a real editorial image and title.
+    # Exclude navigation, header/footer, ads, and right-hand recommendation modules.
+    excluded=re.compile(r"(header|footer|nav|sidebar|right|related|recommend|popular|most-read|hot-news|advert|banner|widget|social|breadcrumb)",re.I)
+    cards=[]
+    for a in soup.select("a[href]"):
+        u=absolute(a.get("href"),url)
+        title=clean(a.get_text(" ",strip=True) or a.get("title",""))
+        if not u or not u.lower().endswith((".htm",".html")) or len(title)<12:
+            continue
+        node=a
+        card=None
+        for _ in range(7):
+            if not getattr(node,"parent",None):break
+            node=node.parent
+            if getattr(node,"name",None) in ("article","li"):
+                card=node
+                break
+            classes=" ".join(node.get("class",[])) if getattr(node,"attrs",None) else ""
+            if re.search(r"(item|news|article|story|post|list)",classes,re.I) and node.select_one("img"):
+                card=node
+                break
+        if card is None:
+            continue
+        classes=" ".join(card.get("class",[]))
+        if excluded.search(classes):
+            continue
+        img=card.select_one("img")
+        if not img:
+            continue
+        cards.append((u,title,card))
+
+    # Find the narrowest repeated article-list container with the largest number
+    # of valid cards. This keeps the central topic stream and rejects sidebar blocks.
+    counts={}
+    for u,title,card in cards:
+        node=card
+        for depth in range(9):
+            if not getattr(node,"parent",None):break
+            node=node.parent
+            if getattr(node,"name",None) in ("body","html"):
+                continue
+            classes=" ".join(node.get("class",[])) if getattr(node,"attrs",None) else ""
+            ident=str(node.get("id","")) if getattr(node,"attrs",None) else ""
+            key=id(node)
+            entry=counts.setdefault(key,{"node":node,"cards":set(),"classes":classes+" "+ident,"depth":depth})
+            entry["cards"].add(u)
+
+    best=None
+    for entry in counts.values():
+        n=len(entry["cards"])
+        if n<3:continue
+        cls=entry["classes"]
+        if excluded.search(cls):continue
+        score=n*10
+        if re.search(r"(topic|content|main|list|news|article|detail|body)",cls,re.I):score+=16
+        if re.search(r"(sidebar|right|related|recommend|popular|hot)",cls,re.I):score-=100
+        # Prefer a focused list wrapper over a broad page wrapper on ties.
+        score-=entry["depth"]*.25
+        if best is None or score>best[0]:best=(score,entry)
+
+    if not best:
+        raise RuntimeError("Không xác định được danh sách bài viết chính của chuyên trang; giữ nguyên dữ liệu cũ.")
+
+    chosen=best[1]["cards"]
     found={}
-    seen=set()
-    queue=[url]
-    while queue and len(seen)<40:
-        page=queue.pop(0)
-        if page in seen:continue
-        seen.add(page)
-        r=S.get(page,timeout=30)
-        r.raise_for_status()
-        s=BeautifulSoup(r.text,"html.parser")
-        for a in s.select("a[href]"):
-            u=absolute(a.get("href"),page)
-            t=clean(a.get_text(" ",strip=True) or a.get("title",""))
-            if u.endswith(".htm") and len(t)>=12:found.setdefault(u,t)
-        for a in s.select('a[rel="next"],.pagination a[href],a[href*="page="]'):
-            u=urljoin(page,a.get("href",""))
-            if urlparse(u).netloc.endswith("baothanhhoa.vn") and u not in seen and u not in queue:queue.append(u)
-        if len(seen)==1 and not found:raise RuntimeError("Không tìm thấy bài viết trên trang chuyên mục.")
+    for u,title,_ in cards:
+        if u in chosen:found.setdefault(u,title)
+    if len(found)<3:
+        raise RuntimeError("Bộ lọc chỉ tìm thấy quá ít bài trong danh sách chính; giữ nguyên dữ liệu cũ.")
+    print("Đã nhận diện",len(found),"bài trong danh sách chính của chuyên trang.")
     return found
 
 def metadata(item):
@@ -140,13 +196,8 @@ def main():
                 results.append(x)
     if not results:
         raise RuntimeError("Không xác minh được bài viết nào; giữ nguyên dữ liệu cũ.")
-    known={x["url"] for x in results}
-    for x in old:
-        if not isinstance(x,dict) or x.get("url") in known:continue
-        migrated=dict(x)
-        if migrated.get("image") and not migrated["image"].startswith("assets/articles/"):
-            migrated["image"]=local_image(migrated["image"],migrated.get("url",""))
-        results.append(migrated)
+    # Chỉ giữ bài đang thực sự nằm trong danh sách chuyên trang; không nối lại
+    # các bài cũ đã bị loại khỏi nguồn hoặc từng bị thu thập nhầm.
     results.sort(key=lambda x:x.get("date") or "",reverse=True)
     OUT.write_text(json.dumps(results,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
     print("Đã ghi",len(results),"bài; ảnh tải về:",sum(1 for x in results if str(x.get("image","")).startswith("assets/articles/")))
