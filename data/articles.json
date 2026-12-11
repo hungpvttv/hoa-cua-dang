@@ -1,30 +1,10 @@
 [
   {
-    "title": "Người “khơi” sức dân ở thôn Phống",
-    "url": "https://baothanhhoa.vn/video/nguoi-khoi-suc-dan-o-thon-phong-312308.htm",
-    "source": "Báo Thanh Hóa",
-    "date": "2026-12-10",
-    "image": "assets/articles/13d1973857943dc1ae65.webp",
-    "visible": true,
-    "pinned": false,
-    "order": 100
-  },
-  {
     "title": "Người kết nối lòng dân ở vùng giáo",
     "url": "https://baothanhhoa.vn/nguoi-ket-noi-long-dan-o-vung-giao-312273.htm",
     "source": "Báo Thanh Hóa",
     "date": "2026-12-10",
     "image": "assets/articles/081af26a1f975b6ea092.webp",
-    "visible": true,
-    "pinned": false,
-    "order": 100
-  },
-  {
-    "title": "Bí thư chi bộ hết lòng vì việc chung",
-    "url": "https://baothanhhoa.vn/bi-thu-chi-bo-het-long-vi-viec-chung-312166.htm",
-    "source": "Báo Thanh Hóa",
-    "date": "2026-12-10",
-    "image": "assets/articles/722e0331aa227208c44c.webp",
     "visible": true,
     "pinned": false,
     "order": 100
@@ -40,41 +20,31 @@
     "order": 100
   },
   {
+    "title": "Bí thư chi bộ hết lòng vì việc chung",
+    "url": "https://baothanhhoa.vn/bi-thu-chi-bo-het-long-vi-viec-chung-312166.htm",
+    "source": "Báo Thanh Hóa",
+    "date": "2026-12-10",
+    "image": "assets/articles/722e0331aa227208c44c.webp",
+    "visible": true,
+    "pinned": false,
+    "order": 100
+  },
+  {
+    "title": "Người “khơi” sức dân ở thôn Phống",
+    "url": "https://baothanhhoa.vn/video/nguoi-khoi-suc-dan-o-thon-phong-312308.htm",
+    "source": "Báo Thanh Hóa",
+    "date": "2026-12-10",
+    "image": "assets/articles/13d1973857943dc1ae65.webp",
+    "visible": true,
+    "pinned": false,
+    "order": 100
+  },
+  {
     "title": "Xã Yên Trường báo công dâng Bác nhân kỷ niệm 65 năm Người về thăm",
     "url": "https://baothanhhoa.vn/xa-yen-truong-bao-cong-dang-bac-nhan-ky-niem-65-nam-nguoi-ve-tham-312181.htm",
     "source": "Báo Thanh Hóa",
     "date": "2026-12-10",
     "image": "assets/articles/df898592eca73f850f84.webp",
-    "visible": true,
-    "pinned": false,
-    "order": 100
-  },
-  {
-    "title": "Khu liên hợp thể thao hiện đại - Kiến tạo tầm vóc mới cho đô thị Thanh Hóa",
-    "url": "https://baothanhhoa.vn/khu-lien-hop-the-thao-hien-dai-kien-tao-tam-voc-moi-cho-do-thi-thanh-hoa-312272.htm",
-    "source": "Báo Thanh Hóa",
-    "date": "2026-12-10",
-    "image": "assets/articles/2afd354451e584013f92.webp",
-    "visible": true,
-    "pinned": false,
-    "order": 100
-  },
-  {
-    "title": "Cấp GCNQSDĐ cho các trường hợp đất giao không đúng thẩm quyền: Gỡ vướng từ cơ sở",
-    "url": "https://baothanhhoa.vn/cap-gcnqsdd-cho-cac-truong-hop-dat-giao-khong-dung-tham-quyen-go-vuong-tu-co-so-312174.htm",
-    "source": "Báo Thanh Hóa",
-    "date": "2026-12-10",
-    "image": "assets/articles/6cba591967eff97b35a4.webp",
-    "visible": true,
-    "pinned": false,
-    "order": 100
-  },
-  {
-    "title": "Thanh Hóa xây dựng dữ liệu dùng chung cho xã, phường theo hướng “cập nhật tại nguồn, sử dụng nhiều lần”",
-    "url": "https://baothanhhoa.vn/thanh-hoa-xay-dung-du-lieu-dung-chung-cho-xa-phuong-theo-huong-cap-nhat-tai-nguon-su-dung-nhieu-lan-312229.htm",
-    "source": "Báo Thanh Hóa",
-    "date": "2026-12-10",
-    "image": "assets/articles/d1564ab01cf761446a42.webp",
     "visible": true,
     "pinned": false,
     "order": 100
@@ -100,6 +70,16 @@
     "order": 100
   },
   {
+    "title": "Tôn vinh những người giữ niềm tin ở cơ sở",
+    "url": "https://baothanhhoa.vn/video/ton-vinh-nhung-nguoi-giu-niem-tin-o-co-so-312237.htm",
+    "source": "Báo Thanh Hóa",
+    "date": "2026-12-09",
+    "image": "assets/articles/8110d3b5a1534e154452.webp",
+    "visible": true,
+    "pinned": false,
+    "order": 100
+  },
+  {
     "title": "Bí thư chi bộ gần dân, khéo vận động sức dân",
     "url": "https://baothanhhoa.vn/bi-thu-chi-bo-gan-dan-kheo-van-dong-suc-dan-312036.htm",
     "source": "Báo Thanh Hóa",
@@ -110,11 +90,11 @@
     "order": 100
   },
   {
-    "title": "Tôn vinh những người giữ niềm tin ở cơ sở",
-    "url": "https://baothanhhoa.vn/video/ton-vinh-nhung-nguoi-giu-niem-tin-o-co-so-312237.htm",
+    "title": "Nghỉ hưu, chưa nghỉ việc làng",
+    "url": "https://baothanhhoa.vn/nghi-huu-chua-nghi-viec-lang-312054.htm",
     "source": "Báo Thanh Hóa",
-    "date": "2026-12-09",
-    "image": "assets/articles/8110d3b5a1534e154452.webp",
+    "date": "2026-12-08",
+    "image": "assets/articles/efedcbd11dff3e4083c4.webp",
     "visible": true,
     "pinned": false,
     "order": 100
@@ -150,16 +130,6 @@
     "order": 100
   },
   {
-    "title": "Nghỉ hưu, chưa nghỉ việc làng",
-    "url": "https://baothanhhoa.vn/nghi-huu-chua-nghi-viec-lang-312054.htm",
-    "source": "Báo Thanh Hóa",
-    "date": "2026-12-08",
-    "image": "assets/articles/efedcbd11dff3e4083c4.webp",
-    "visible": true,
-    "pinned": false,
-    "order": 100
-  },
-  {
     "title": "Lan tỏa những việc làm theo Bác ở phường Nguyệt Viên",
     "url": "https://baothanhhoa.vn/lan-toa-nhung-viec-lam-theo-bac-o-phuong-nguyet-vien-311849.htm",
     "source": "Báo Thanh Hóa",
@@ -190,16 +160,6 @@
     "order": 100
   },
   {
-    "title": "Phát huy truyền thống cách mạng, xây dựng Chi bộ Hàm Hạ tiêu biểu",
-    "url": "https://baothanhhoa.vn/phat-huy-truyen-thong-cach-mang-xay-dung-chi-bo-ham-ha-tieu-bieu-311702.htm",
-    "source": "Báo Thanh Hóa",
-    "date": "2026-12-06",
-    "image": "assets/articles/21ff5effd034d5679d0e.webp",
-    "visible": true,
-    "pinned": false,
-    "order": 100
-  },
-  {
     "title": "Bí thư chi bộ 9X vận động đồng bào Khơ Mú hiến đất mở đường",
     "url": "https://baothanhhoa.vn/bi-thu-chi-bo-9x-van-dong-dong-bao-kho-mu-hien-dat-mo-duong-311665.htm",
     "source": "Báo Thanh Hóa",
@@ -210,21 +170,11 @@
     "order": 100
   },
   {
-    "title": "Đánh thức giá trị Việt ở tuổi trẻ xứ Thanh",
-    "url": "https://baothanhhoa.vn/danh-thuc-gia-tri-viet-o-tuoi-tre-xu-thanh-311615.htm",
+    "title": "Phát huy truyền thống cách mạng, xây dựng Chi bộ Hàm Hạ tiêu biểu",
+    "url": "https://baothanhhoa.vn/phat-huy-truyen-thong-cach-mang-xay-dung-chi-bo-ham-ha-tieu-bieu-311702.htm",
     "source": "Báo Thanh Hóa",
     "date": "2026-12-06",
-    "image": "assets/articles/b77fc41bebbbaed44c2b.webp",
-    "visible": true,
-    "pinned": false,
-    "order": 100
-  },
-  {
-    "title": "Xác định đúng vị trí việc làm",
-    "url": "https://baothanhhoa.vn/xac-dinh-dung-vi-tri-viec-lam-311397.htm",
-    "source": "Báo Thanh Hóa",
-    "date": "2026-12-04",
-    "image": "assets/articles/0e2031d7a7dbd3b6e8a9.webp",
+    "image": "assets/articles/21ff5effd034d5679d0e.webp",
     "visible": true,
     "pinned": false,
     "order": 100
@@ -240,71 +190,11 @@
     "order": 100
   },
   {
-    "title": "Từ nhận diện vấn đề sang tạo chuyển biến thực chất",
-    "url": "https://baothanhhoa.vn/tu-nhan-dien-van-de-sang-tao-chuyen-bien-thuc-chat-310910.htm",
-    "source": "Báo Thanh Hóa",
-    "date": "2026-11-30",
-    "image": "assets/articles/4b80370c68e5fdc6ec98.webp",
-    "visible": true,
-    "pinned": false,
-    "order": 100
-  },
-  {
-    "title": "Tăng tốc từ tư duy đến hành động",
-    "url": "https://baothanhhoa.vn/tang-toc-tu-tu-duy-den-hanh-dong-310563.htm",
-    "source": "Báo Thanh Hóa",
-    "date": "2026-11-27",
-    "image": "assets/articles/510691a6f02a7ff71122.webp",
-    "visible": true,
-    "pinned": false,
-    "order": 100
-  },
-  {
     "title": "Na Mèo - điểm hẹn sắc màu vùng biên",
     "url": "https://baothanhhoa.vn/na-meo-diem-hen-sac-mau-vung-bien-309518.htm",
     "source": "Báo Thanh Hóa",
     "date": "2026-11-22",
     "image": "assets/articles/07fe0f0fcc1c4b5a0633.webp",
-    "visible": true,
-    "pinned": false,
-    "order": 100
-  },
-  {
-    "title": "Du lịch di sản: Hướng phát triển",
-    "url": "https://baothanhhoa.vn/du-lich-di-san-huong-phat-trien-309505.htm",
-    "source": "Báo Thanh Hóa",
-    "date": "2026-11-22",
-    "image": "assets/articles/8d6a720319c868b89998.webp",
-    "visible": true,
-    "pinned": false,
-    "order": 100
-  },
-  {
-    "title": "Mỗi ngày đến trường là một ngày vui",
-    "url": "https://baothanhhoa.vn/moi-ngay-den-truong-la-mot-ngay-vui-309501.htm",
-    "source": "Báo Thanh Hóa",
-    "date": "2026-11-22",
-    "image": "assets/articles/fde36222e6d311478cfc.webp",
-    "visible": true,
-    "pinned": false,
-    "order": 100
-  },
-  {
-    "title": "“Gương phong tục” - Đọc lời xưa, ngẫm chuyện nay",
-    "url": "https://baothanhhoa.vn/guong-phong-tuc-doc-loi-xua-ngam-chuyen-nay-309510.htm",
-    "source": "Báo Thanh Hóa",
-    "date": "2026-11-21",
-    "image": "assets/articles/38949372a8d44665b24c.webp",
-    "visible": true,
-    "pinned": false,
-    "order": 100
-  },
-  {
-    "title": "Từ mạch nguồn văn hóa đến miền du lịch cộng đồng",
-    "url": "https://baothanhhoa.vn/tu-mach-nguon-van-hoa-den-mien-du-lich-cong-dong-309506.htm",
-    "source": "Báo Thanh Hóa",
-    "date": "2026-11-21",
-    "image": "assets/articles/ea88b2d4b9e6cff7ad66.webp",
     "visible": true,
     "pinned": false,
     "order": 100
@@ -355,86 +245,6 @@
     "source": "Báo Thanh Hóa",
     "date": "2026-01-06",
     "image": "assets/articles/a76b930b2f74c5ea0f6f.webp",
-    "visible": true,
-    "pinned": false,
-    "order": 100
-  },
-  {
-    "title": "Xây dựng nền hành chính hiện đại",
-    "url": "https://baothanhhoa.vn/xay-dung-nen-hanh-chinh-hien-dai-274140.htm",
-    "source": "Báo Thanh Hóa",
-    "date": "2026-01-05",
-    "image": "assets/articles/5fc32124bef0c17cd1e0.webp",
-    "visible": true,
-    "pinned": false,
-    "order": 100
-  },
-  {
-    "title": "Xã Lưu Vệ cần tiếp tục quảng bá tiềm năng, lợi thế để thu hút đầu tư, xúc tiến thương mại",
-    "url": "https://baothanhhoa.vn/xa-luu-ve-can-tiep-tuc-quang-ba-tiem-nang-loi-the-de-thu-hut-dau-tu-xuc-tien-thuong-mai-274077.htm",
-    "source": "Báo Thanh Hóa",
-    "date": "2026-01-05",
-    "image": "assets/articles/074cc28b1028c65506a9.webp",
-    "visible": true,
-    "pinned": false,
-    "order": 100
-  },
-  {
-    "title": "“Xã lên phường” - hành trình cần bước chuyển năng động",
-    "url": "https://baothanhhoa.vn/xa-len-phuong-hanh-trinh-can-buoc-chuyen-nang-dong-273920.htm",
-    "source": "Báo Thanh Hóa",
-    "date": "2026-01-04",
-    "image": "assets/articles/6170d0f383c6d147dd12.webp",
-    "visible": true,
-    "pinned": false,
-    "order": 100
-  },
-  {
-    "title": "Các làng nghề miến dong tất bật cho vụ tết",
-    "url": "https://baothanhhoa.vn/cac-lang-nghe-mien-dong-tat-bat-cho-vu-tet-273931.htm",
-    "source": "Báo Thanh Hóa",
-    "date": "2026-01-04",
-    "image": "assets/articles/baa2a69124245f103b50.webp",
-    "visible": true,
-    "pinned": false,
-    "order": 100
-  },
-  {
-    "title": "Xây dựng chính quyền đồng hành, phục vụ",
-    "url": "https://baothanhhoa.vn/xay-dung-chinh-quyen-dong-hanh-phuc-vu-273863.htm",
-    "source": "Báo Thanh Hóa",
-    "date": "2026-01-02",
-    "image": "assets/articles/f945a35cfe35ccadf37c.webp",
-    "visible": true,
-    "pinned": false,
-    "order": 100
-  },
-  {
-    "title": "Đưa sản phẩm OCOP vươn xa",
-    "url": "https://baothanhhoa.vn/dua-san-pham-ocop-vuon-xa-273654.htm",
-    "source": "Báo Thanh Hóa",
-    "date": "2025-12-31",
-    "image": "assets/articles/466fb3b4ab64fc3d17f8.webp",
-    "visible": true,
-    "pinned": false,
-    "order": 100
-  },
-  {
-    "title": "“Đánh thức” vùng đất trũng từ cây sen",
-    "url": "https://baothanhhoa.vn/danh-thuc-vung-dat-trung-tu-cay-sen-273651.htm",
-    "source": "Báo Thanh Hóa",
-    "date": "2025-12-31",
-    "image": "assets/articles/c0972ab35d6cb244433c.webp",
-    "visible": true,
-    "pinned": false,
-    "order": 100
-  },
-  {
-    "title": "Đưa nông sản xứ Thanh tham gia sâu vào các chuỗi giá trị",
-    "url": "https://baothanhhoa.vn/dua-nong-san-xu-thanh-tham-gia-sau-vao-cac-chuoi-gia-tri-272416.htm",
-    "source": "Báo Thanh Hóa",
-    "date": "2025-12-20",
-    "image": "assets/articles/b18967fb4773e12f1faf.webp",
     "visible": true,
     "pinned": false,
     "order": 100
