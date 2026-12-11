@@ -142,7 +142,23 @@ def get_links(url):
         found.setdefault(article_url,title)
 
     if len(found)<3:
+        print("DEBUG: kiểm tra cấu trúc link bài viết trên trang nguồn")
+        shown=0
+        for link in soup.select("a[href]"):
+            au=absolute(link.get("href"),url)
+            tt=clean(link.get_text(" ",strip=True) or link.get("title",""))
+            if not au or not au.lower().endswith((".htm",".html")) or len(tt)<12:continue
+            node=link
+            chain=[]
+            for _ in range(7):
+                if not getattr(node,"parent",None):break
+                node=node.parent
+                chain.append(str(getattr(node,"name",""))+"."+class_text(node)[:120])
+            print("DEBUG LINK:",tt[:100]," | "," > ".join(chain))
+            shown+=1
+            if shown>=35:break
         raise RuntimeError(
+
             "Không nhận diện đủ bài trong danh sách chính của chuyên trang sau khi loại widget; "
             "giữ nguyên dữ liệu cũ để tránh đồng bộ sai."
         )
