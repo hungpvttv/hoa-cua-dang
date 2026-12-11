@@ -12,7 +12,7 @@ og=escape(urljoin(canonical,seo.get("ogImage","")),quote=True);url=escape(canoni
 if not title or not desc or not og:raise SystemExit("Thiếu title, description hoặc ogImage.")
 tags=f"""<!-- CMS-SEO:BEGIN -->
 <title>{title}</title>
-<meta name="description" content="{desc}">
+<meta name="description" content="{desc}">\n<meta name="robots" content="index,follow,max-image-preview:large">
 <link rel="canonical" href="{url}">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="vi_VN">
