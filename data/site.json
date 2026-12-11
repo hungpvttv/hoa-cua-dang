@@ -20,7 +20,7 @@
   "display": {
     "articleInitialCount": 6,
     "socialInitialCount": 6,
-    "showStats": true
+    "showStats": false
   },
   "footer": {
     "description": "Trang tổng hợp \"Hoa của Đảng\" do Báo và Phát thanh, Truyền hình Thanh Hóa thực hiện.",
