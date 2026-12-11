@@ -47,15 +47,6 @@
 }
 .archive-page .archive-brand .brand-caption{font-size:inherit;max-width:760px}
 
-.archive-page .archive-brand{
-  display:inline-flex;
-  min-width:0;
-  color:var(--ink);
-  font-family:"Be Vietnam Pro",sans-serif;
-  font-size:16px;
-  font-weight:800;
-  line-height:1.3;
-}
 .archive-page .archive-home-link{
   position:absolute;
   right:26px;
