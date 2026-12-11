@@ -170,3 +170,6 @@
   .archive-page .archive-home-link{right:8px;padding:8px 9px;font-size:9px;letter-spacing:.025em}
   .archive-page .footer-inner{gap:14px}
 }
+
+/* Automatic editorial statistics strip below the hero. */
+.stats-bar{background:#a90f2a;color:#fff8e9;border-top:1px solid rgba(255,255,255,.12);border-bottom:1px solid rgba(255,255,255,.12)}.stats-inner{max-width:900px;margin:0 auto;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));min-height:68px}.stat-item{display:flex;flex-direction:column;justify-content:center;align-items:flex-start;padding:7px 28px;border-right:1px solid rgba(255,255,255,.16)}.stat-item:last-child{border-right:0}.stat-item strong{font-family:"Noto Serif",serif;color:#ffe000;font-size:clamp(23px,2.2vw,32px);line-height:1.15;font-weight:800;font-variant-numeric:tabular-nums}.stat-item span{font-size:11px;line-height:1.4;color:#fff8e9}@media(max-width:560px){.stats-inner{min-height:60px}.stat-item{padding:7px 12px;align-items:center}.stat-item strong{font-size:23px}.stat-item span{font-size:10px}}
