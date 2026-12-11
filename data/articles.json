@@ -20,21 +20,21 @@
     "order": 100
   },
   {
-    "title": "Người kết nối lòng dân ở vùng giáo",
-    "url": "https://baothanhhoa.vn/nguoi-ket-noi-long-dan-o-vung-giao-312273.htm",
-    "source": "Báo Thanh Hóa",
-    "date": "2026-12-10",
-    "image": "assets/articles/081af26a1f975b6ea092.webp",
-    "visible": true,
-    "pinned": false,
-    "order": 100
-  },
-  {
     "title": "Bí thư chi bộ hết lòng vì việc chung",
     "url": "https://baothanhhoa.vn/bi-thu-chi-bo-het-long-vi-viec-chung-312166.htm",
     "source": "Báo Thanh Hóa",
     "date": "2026-12-10",
     "image": "assets/articles/722e0331aa227208c44c.webp",
+    "visible": true,
+    "pinned": false,
+    "order": 100
+  },
+  {
+    "title": "Người kết nối lòng dân ở vùng giáo",
+    "url": "https://baothanhhoa.vn/nguoi-ket-noi-long-dan-o-vung-giao-312273.htm",
+    "source": "Báo Thanh Hóa",
+    "date": "2026-12-10",
+    "image": "assets/articles/081af26a1f975b6ea092.webp",
     "visible": true,
     "pinned": false,
     "order": 100
