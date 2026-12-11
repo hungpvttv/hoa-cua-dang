@@ -38,5 +38,37 @@
     "visible": true,
     "pinned": false,
     "order": 100
+  },
+  {
+    "title": " Tôn vinh những người giữ niềm tin ở cơ sở",
+    "url": "https://www.youtube.com/watch?v=EKxBubIRmUY",
+    "type": "YouTube Video",
+    "visible": true,
+    "pinned": false,
+    "order": 100
+  },
+  {
+    "title": " Nuôi khát vọng phát triển bằng trách nhiệm người đứng đầu cơ sở",
+    "url": "https://www.youtube.com/watch?v=j8TemkOHfZw",
+    "type": "YouTube Video",
+    "visible": true,
+    "pinned": false,
+    "order": 100
+  },
+  {
+    "title": " Người gieo đồng thuận ở vùng giáo",
+    "url": "https://www.youtube.com/watch?v=R72seVoOYfM",
+    "type": "YouTube Video",
+    "visible": true,
+    "pinned": false,
+    "order": 100
+  },
+  {
+    "title": "Người “khơi” sức dân ở thôn Phống",
+    "url": "https://www.youtube.com/watch?v=bIqVqxFBg2Q",
+    "type": "YouTube Video",
+    "visible": true,
+    "pinned": false,
+    "order": 100
   }
 ]
