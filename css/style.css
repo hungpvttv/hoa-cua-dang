@@ -106,7 +106,7 @@
   display:flex;
   align-items:center;
   justify-content:center;
-  gap:16px;
+  gap:14px;
   width:max-content;
   max-width:100%;
   min-width:0;
@@ -114,7 +114,7 @@
   color:var(--red);
   text-align:center;
   font-family:"Be Vietnam Pro",sans-serif;
-  font-size:clamp(19px,2.15vw,30px);
+  font-size:clamp(17px,1.9vw,26px);
   font-weight:800;
   line-height:1.18;
   text-transform:uppercase;
@@ -126,9 +126,9 @@
   object-fit:contain;
   flex:0 0 auto;
 }
-.archive-page .archive-brand .brand-caption{
+ .archive-page .archive-brand .brand-caption{
   display:block;
-  max-width:760px;
+  max-width:660px;
   color:var(--red);
   font:inherit;
   line-height:1.18;
