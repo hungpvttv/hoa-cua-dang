@@ -1,0 +1,113 @@
+media:
+  - name: images
+    label: Hình ảnh
+    input: assets
+    output: assets
+    categories: [image]
+    extensions: [png, jpg, jpeg, webp, svg]
+    rename: safe
+content:
+  - name: site
+    label: Cấu hình trang
+    type: file
+    path: data/site.json
+    fields:
+      - name: header
+        label: Header
+        type: object
+        fields:
+          - name: logo
+            label: Logo Báo Thanh Hóa
+            type: image
+            options: { media: images }
+          - name: showNavigation
+            label: Hiển thị điều hướng
+            type: boolean
+      - name: hero
+        label: Banner
+        type: object
+        fields:
+          - name: desktopBanner
+            label: Hero Image PC
+            type: image
+            options: { media: images }
+          - name: mobileBanner
+            label: Hero Image Mobile
+            type: image
+            options: { media: images }
+      - name: seo
+        label: SEO và chia sẻ
+        type: object
+        fields:
+          - { name: title, label: Tiêu đề SEO, type: string, required: true }
+          - { name: description, label: Mô tả SEO, type: text }
+          - name: ogImage
+            label: Thumbnail chia sẻ
+            type: image
+            options: { media: images }
+          - { name: canonicalUrl, label: Canonical URL, type: string }
+      - name: articles
+        label: Nguồn Báo điện tử
+        type: object
+        fields:
+          - { name: sourceUrl, label: Đường dẫn chuyên trang, type: string }
+          - { name: autoUpdate, label: Tự động cập nhật 5 phút/lần, type: boolean }
+      - name: display
+        label: Hiển thị
+        type: object
+        fields:
+          - { name: articleInitialCount, label: Số bài báo trang chủ, type: number }
+          - { name: socialInitialCount, label: Số video trang chủ, type: number }
+      - name: footer
+        label: Footer
+        type: object
+        fields:
+          - { name: description, label: Nội dung giới thiệu, type: text }
+          - { name: copyright, label: Bản quyền, type: string }
+  - name: articles
+    label: Báo điện tử – Dữ liệu tự động
+    type: file
+    path: data/articles.json
+    list: true
+    fields:
+      - { name: title, label: Tiêu đề, type: string, readonly: true }
+      - { name: url, label: Link bài gốc, type: string, readonly: true }
+      - { name: source, label: Nguồn, type: string, readonly: true }
+      - { name: date, label: Ngày đăng, type: date, readonly: true }
+      - { name: image, label: Thumbnail nguồn, type: string, readonly: true }
+      - { name: visible, label: Hiển thị, type: boolean, default: true }
+      - { name: pinned, label: Ghim lên đầu, type: boolean, default: false }
+      - { name: order, label: Thứ tự ưu tiên, type: number, default: 100 }
+  - name: social
+    label: Mạng xã hội
+    type: file
+    path: data/social.json
+    list: true
+    fields:
+      - { name: title, label: Tiêu đề video, type: string, required: true }
+      - { name: url, label: Đường dẫn video, type: string, required: true }
+      - name: type
+        label: Nền tảng
+        type: select
+        options:
+          values: [YouTube Video, YouTube Shorts, Facebook Reels, TikTok Video]
+      - { name: typeLabel, label: Nhãn hiển thị, type: string }
+      - name: image
+        label: Ảnh thumbnail video
+        type: image
+        options: { media: images }
+      - { name: visible, label: Hiển thị, type: boolean, default: true }
+      - { name: pinned, label: Ghim ưu tiên, type: boolean, default: false }
+      - { name: order, label: Thứ tự, type: number, default: 100 }
+actions:
+  - name: sync_articles
+    label: Cập nhật bài báo ngay
+    workflow: sync-articles.yml
+    scope: sidebar
+    confirm:
+      title: Đồng bộ bài báo từ Báo Thanh Hóa?
+      message: Lấy bài viết từ chuyên trang, giữ nguyên thiết lập biên tập.
+      button: Bắt đầu cập nhật
+settings:
+  content:
+    merge: true
