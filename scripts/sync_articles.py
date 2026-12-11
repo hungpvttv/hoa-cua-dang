@@ -70,99 +70,31 @@ def get_links(url):
     r.raise_for_status()
     soup=BeautifulSoup(r.text,"html.parser")
 
-    # Widget headings explicitly identified from the supplied screenshots.
-    widget_heading=re.compile(
-        r"(vận hành chính quyền địa phương hai cấp|đọc nhiều nhất|"
-        r"vấn đề và sự kiện|sản phẩm thương hiệu xứ thanh|báo hằng tháng)",
-        re.I
-    )
-    excluded_class=re.compile(
-        r"(header|footer|navbar|navigation|sidebar|right[-_ ]?col|"
-        r"related|recommend|popular|most[-_ ]?read|hot[-_ ]?news|"
-        r"advert|ads[-_ ]|banner|widget|social|breadcrumb|"
-        r"weather|stock|exchange|market[-_ ]?ticker)",
-        re.I
-    )
-
-    def node_text(node):
-        return clean(node.get_text(" ",strip=True)) if node else ""
-
-    def class_text(node):
-        if not getattr(node,"attrs",None):return ""
-        return " ".join(node.get("class",[]))+" "+str(node.get("id",""))
-
-    def is_widget(card):
-        node=card
-        # A widget title is usually a sibling of its cards inside the widget wrapper.
-        # Walk upward and inspect each enclosing block, stopping before the page body.
-        for _ in range(10):
-            if not getattr(node,"parent",None):break
-            node=node.parent
-            if getattr(node,"name",None) in ("body","html"):break
-            cls=class_text(node)
-            if excluded_class.search(cls):return True
-            headings=node.find_all(["h1","h2","h3","h4","h5","strong"],recursive=True)
-            for h in headings[:12]:
-                if widget_heading.search(node_text(h)):return True
-            # Some CMS widgets render their title as a link or plain div.
-            for h in node.select(".title,.heading,.widget-title,.box-title,.block-title"):
-                if widget_heading.search(node_text(h)):return True
-        return False
-
+    # The live topic-page DOM has two editorial areas:
+    # 1) div.abf-cate: featured stories at the top of the topic page.
+    # 2) div.timeline.content-col: the central article stream.
+    # Sidebar widgets, ticker, banners, header/footer and recommendation blocks
+    # are deliberately outside these selectors.
+    selectors=("div.abf-cate article.story", "div.timeline.content-col article.story")
     found={}
-    for link in soup.select("a[href]"):
-        href=link.get("href","")
-        article_url=absolute(href,url)
-        title=clean(link.get_text(" ",strip=True) or link.get("title",""))
-        if not article_url or not article_url.lower().endswith((".htm",".html")) or len(title)<12:
-            continue
-
-        # Find the individual editorial card, not an arbitrary page ancestor.
-        card=link
-        candidate=None
-        for _ in range(8):
-            if not getattr(card,"parent",None):break
-            card=card.parent
-            if getattr(card,"name",None) in ("article","li"):
-                candidate=card
-                break
-            cls=class_text(card)
-            if re.search(r"(article[-_ ]?item|news[-_ ]?item|story[-_ ]?item|post[-_ ]?item|list[-_ ]?item)",cls,re.I):
-                candidate=card
-                break
-        if candidate is None:
-            continue
-        if is_widget(candidate):
-            continue
-        # Main stream cards carry an editorial thumbnail. Widget links without
-        # thumbnails are intentionally not collected.
-        img=candidate.select_one("img")
-        if not img:
-            continue
+    for card in soup.select(",".join(selectors)):
+        link=card.select_one("a[href$='.htm'],a[href$='.html']")
+        if not link:continue
+        article_url=absolute(link.get("href"),url)
+        if not article_url:continue
+        heading=card.select_one(".story__heading, h2, h3")
+        title=clean((heading or link).get_text(" ",strip=True) or link.get("title",""))
+        if len(title)<12:continue
+        # A story card must carry an editorial thumbnail; omit text-only widget links.
+        if not card.select_one("img"):continue
         found.setdefault(article_url,title)
 
     if len(found)<3:
-        print("DEBUG: kiểm tra cấu trúc link bài viết trên trang nguồn")
-        shown=0
-        for link in soup.select("a[href]"):
-            au=absolute(link.get("href"),url)
-            tt=clean(link.get_text(" ",strip=True) or link.get("title",""))
-            if not au or not au.lower().endswith((".htm",".html")) or len(tt)<12:continue
-            node=link
-            chain=[]
-            for _ in range(7):
-                if not getattr(node,"parent",None):break
-                node=node.parent
-                chain.append(str(getattr(node,"name",""))+"."+class_text(node)[:120])
-            print("DEBUG LINK:",tt[:100]," | "," > ".join(chain))
-            shown+=1
-            if shown>=35:break
         raise RuntimeError(
-
-            "Không nhận diện đủ bài trong danh sách chính của chuyên trang sau khi loại widget; "
+            "Không tìm thấy đủ bài trong hai vùng biên tập chính (abf-cate và timeline.content-col); "
             "giữ nguyên dữ liệu cũ để tránh đồng bộ sai."
         )
-    print("Đã nhận diện",len(found),"bài thuộc danh sách chính sau khi loại các widget.")
+    print("Đã nhận diện",len(found),"bài trong vùng bài nổi bật và danh sách chính; đã bỏ qua widget.")
     return found
 
 def metadata(item):
