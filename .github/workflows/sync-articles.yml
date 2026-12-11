@@ -3,6 +3,11 @@ on:
   push:
     paths: ["scripts/sync_articles.py"]
   workflow_dispatch:
+    inputs:
+      payload:
+        description: Pages CMS action context (JSON)
+        required: true
+        type: string
   schedule:
     - cron: "*/5 * * * *"
 permissions:
