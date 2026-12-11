@@ -77,3 +77,96 @@
   .archive-page .archive-home-link{padding:9px 12px;font-size:10px;letter-spacing:.04em}
   .archive-page .footer-inner{gap:14px}
 }
+
+/* Shared masthead and footer for both archive/detail pages. */
+.archive-page .archive-header{
+  position:fixed!important;
+  inset:0 0 auto 0;
+  z-index:1000;
+  width:100%;
+  min-height:86px;
+  background:rgba(247,241,231,.98);
+  -webkit-backdrop-filter:blur(12px);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid rgba(143,23,50,.13);
+  box-shadow:0 1px 8px rgba(66,25,25,.04);
+}
+.archive-page{padding-top:86px!important}
+.archive-page .archive-header-inner{
+  position:relative;
+  min-height:86px;
+  max-width:1440px;
+  margin:0 auto;
+  padding:10px 190px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+}
+.archive-page .archive-brand{
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  gap:16px;
+  width:max-content;
+  max-width:100%;
+  min-width:0;
+  margin:0;
+  color:var(--red);
+  text-align:center;
+  font-family:"Be Vietnam Pro",sans-serif;
+  font-size:clamp(19px,2.15vw,30px);
+  font-weight:800;
+  line-height:1.18;
+  text-transform:uppercase;
+}
+.archive-page .archive-brand img{
+  display:block;
+  width:76px;
+  max-height:62px;
+  object-fit:contain;
+  flex:0 0 auto;
+}
+.archive-page .archive-brand .brand-caption{
+  display:block;
+  max-width:760px;
+  color:var(--red);
+  font:inherit;
+  line-height:1.18;
+}
+.archive-page .archive-home-link{
+  position:absolute;
+  top:50%;
+  right:26px;
+  transform:translateY(-50%);
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  margin:0;
+  padding:11px 22px;
+  font-family:"Be Vietnam Pro",sans-serif;
+  font-size:12px;
+  line-height:1.4;
+  font-weight:800;
+  letter-spacing:.08em;
+  white-space:nowrap;
+}
+.archive-page .archive-content{min-height:65vh}
+.archive-page .site-footer{margin-top:0}
+.archive-page .footer-inner{max-width:1180px}
+@media(max-width:800px){
+  .archive-page .archive-header-inner{padding:10px 150px;min-height:76px}
+  .archive-page{padding-top:76px!important}
+  .archive-page .archive-brand{gap:9px;font-size:clamp(14px,2.2vw,19px)}
+  .archive-page .archive-brand img{width:52px;max-height:46px}
+  .archive-page .archive-home-link{right:12px;padding:9px 12px;font-size:11px}
+}
+@media(max-width:560px){
+  .archive-page .archive-header{min-height:68px}
+  .archive-page .archive-header-inner{min-height:68px;padding:8px 94px 8px 10px}
+  .archive-page{padding-top:68px!important}
+  .archive-page .archive-brand{gap:7px;font-size:clamp(10px,2.8vw,13px);justify-content:flex-start}
+  .archive-page .archive-brand img{width:38px;max-height:36px}
+  .archive-page .archive-brand .brand-caption{max-width:calc(100vw - 150px);line-height:1.15}
+  .archive-page .archive-home-link{right:8px;padding:8px 9px;font-size:9px;letter-spacing:.025em}
+  .archive-page .footer-inner{gap:14px}
+}
