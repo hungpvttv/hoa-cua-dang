@@ -1,5 +1,15 @@
 [
   {
+    "title": "Người góp sức đổi thay bản vùng biên",
+    "url": "https://baothanhhoa.vn/nguoi-gop-suc-doi-thay-ban-vung-bien-312456.htm",
+    "source": "Báo Thanh Hóa",
+    "date": "2026-12-12",
+    "image": "assets/articles/6982832dccd6bf62ac95.webp",
+    "visible": true,
+    "pinned": false,
+    "order": 100
+  },
+  {
     "title": "Bí thư Chi bộ gần dân, sát cơ sở",
     "url": "https://baothanhhoa.vn/bi-thu-chi-bo-gan-dan-sat-co-so-312398.htm",
     "source": "Báo Thanh Hóa",
@@ -20,6 +30,16 @@
     "order": 100
   },
   {
+    "title": "Người kết nối lòng dân ở vùng giáo",
+    "url": "https://baothanhhoa.vn/nguoi-ket-noi-long-dan-o-vung-giao-312273.htm",
+    "source": "Báo Thanh Hóa",
+    "date": "2026-12-10",
+    "image": "assets/articles/081af26a1f975b6ea092.webp",
+    "visible": true,
+    "pinned": false,
+    "order": 100
+  },
+  {
     "title": "Phường Đông Quang trao tặng Huân chương Bảo vệ Tổ quốc hạng Ba và Huy hiệu Đảng đợt 7/11",
     "url": "https://baothanhhoa.vn/phuong-dong-quang-trao-tang-huan-chuong-bao-ve-to-quoc-hang-ba-va-huy-hieu-dang-dot-7-11-312232.htm",
     "source": "Báo Thanh Hóa",
@@ -35,16 +55,6 @@
     "source": "Báo Thanh Hóa",
     "date": "2026-12-10",
     "image": "assets/articles/722e0331aa227208c44c.webp",
-    "visible": true,
-    "pinned": false,
-    "order": 100
-  },
-  {
-    "title": "Người kết nối lòng dân ở vùng giáo",
-    "url": "https://baothanhhoa.vn/nguoi-ket-noi-long-dan-o-vung-giao-312273.htm",
-    "source": "Báo Thanh Hóa",
-    "date": "2026-12-10",
-    "image": "assets/articles/081af26a1f975b6ea092.webp",
     "visible": true,
     "pinned": false,
     "order": 100
@@ -185,16 +195,6 @@
     "source": "Báo Thanh Hóa",
     "date": "2026-11-16",
     "image": "assets/articles/524c5c94b8286bc772f3.webp",
-    "visible": true,
-    "pinned": false,
-    "order": 100
-  },
-  {
-    "title": "Bí thư chi bộ “Thạc sĩ” lan tỏa tinh thần sản xuất nông nghiệp quy mô lớn",
-    "url": "https://baothanhhoa.vn/bi-thu-chi-bo-thac-si-lan-toa-tinh-than-san-xuat-nong-nghiep-quy-mo-lon-308638.htm",
-    "source": "Báo Thanh Hóa",
-    "date": "2026-11-05",
-    "image": "assets/articles/69f9f81b58394de923e9.webp",
     "visible": true,
     "pinned": false,
     "order": 100
