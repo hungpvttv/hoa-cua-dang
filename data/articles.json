@@ -10,21 +10,21 @@
     "order": 100
   },
   {
-    "title": "Bí thư Chi bộ gần dân, sát cơ sở",
-    "url": "https://baothanhhoa.vn/bi-thu-chi-bo-gan-dan-sat-co-so-312398.htm",
-    "source": "Báo Thanh Hóa",
-    "date": "2026-12-11",
-    "image": "assets/articles/068ba839366e537a9eef.webp",
-    "visible": true,
-    "pinned": false,
-    "order": 100
-  },
-  {
     "title": "Gần dân, sát dân, để chăm lo cho dân",
     "url": "https://baothanhhoa.vn/video/gan-dan-sat-dan-de-cham-lo-cho-dan-312403.htm",
     "source": "Báo Thanh Hóa",
     "date": "2026-12-11",
     "image": "assets/articles/b158c3a697db50f9e391.webp",
+    "visible": true,
+    "pinned": false,
+    "order": 100
+  },
+  {
+    "title": "Bí thư Chi bộ gần dân, sát cơ sở",
+    "url": "https://baothanhhoa.vn/bi-thu-chi-bo-gan-dan-sat-co-so-312398.htm",
+    "source": "Báo Thanh Hóa",
+    "date": "2026-12-11",
+    "image": "assets/articles/068ba839366e537a9eef.webp",
     "visible": true,
     "pinned": false,
     "order": 100
