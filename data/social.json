@@ -70,5 +70,21 @@
     "visible": true,
     "pinned": false,
     "order": 100
+  },
+  {
+    "title": " Gần dân, sát dân, để chăm lo cho dân | Shorts",
+    "url": "https://www.youtube.com/watch?v=xEEo2EeFRnY",
+    "type": "YouTube Shorts",
+    "visible": true,
+    "pinned": false,
+    "order": 100
+  },
+  {
+    "title": " Gần dân, sát dân, để chăm lo cho dân",
+    "url": "https://www.youtube.com/watch?v=Dpxc6ZKA7ZY",
+    "type": "YouTube Video",
+    "visible": true,
+    "pinned": false,
+    "order": 100
   }
 ]
