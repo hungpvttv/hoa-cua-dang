@@ -1,10 +1,40 @@
 [
   {
+    "title": "Bí thư Chi bộ gần dân, sát cơ sở",
+    "url": "https://baothanhhoa.vn/bi-thu-chi-bo-gan-dan-sat-co-so-312398.htm",
+    "source": "Báo Thanh Hóa",
+    "date": "2026-12-11",
+    "image": "assets/articles/068ba839366e537a9eef.webp",
+    "visible": true,
+    "pinned": false,
+    "order": 100
+  },
+  {
+    "title": "Gần dân, sát dân, để chăm lo cho dân",
+    "url": "https://baothanhhoa.vn/video/gan-dan-sat-dan-de-cham-lo-cho-dan-312403.htm",
+    "source": "Báo Thanh Hóa",
+    "date": "2026-12-11",
+    "image": "assets/articles/b158c3a697db50f9e391.webp",
+    "visible": true,
+    "pinned": false,
+    "order": 100
+  },
+  {
     "title": "Người “khơi” sức dân ở thôn Phống",
     "url": "https://baothanhhoa.vn/video/nguoi-khoi-suc-dan-o-thon-phong-312308.htm",
     "source": "Báo Thanh Hóa",
     "date": "2026-12-10",
     "image": "assets/articles/13d1973857943dc1ae65.webp",
+    "visible": true,
+    "pinned": false,
+    "order": 100
+  },
+  {
+    "title": "Người kết nối lòng dân ở vùng giáo",
+    "url": "https://baothanhhoa.vn/nguoi-ket-noi-long-dan-o-vung-giao-312273.htm",
+    "source": "Báo Thanh Hóa",
+    "date": "2026-12-10",
+    "image": "assets/articles/081af26a1f975b6ea092.webp",
     "visible": true,
     "pinned": false,
     "order": 100
@@ -25,26 +55,6 @@
     "source": "Báo Thanh Hóa",
     "date": "2026-12-10",
     "image": "assets/articles/722e0331aa227208c44c.webp",
-    "visible": true,
-    "pinned": false,
-    "order": 100
-  },
-  {
-    "title": "Người kết nối lòng dân ở vùng giáo",
-    "url": "https://baothanhhoa.vn/nguoi-ket-noi-long-dan-o-vung-giao-312273.htm",
-    "source": "Báo Thanh Hóa",
-    "date": "2026-12-10",
-    "image": "assets/articles/081af26a1f975b6ea092.webp",
-    "visible": true,
-    "pinned": false,
-    "order": 100
-  },
-  {
-    "title": "Người gieo đồng thuận ở vùng giáo",
-    "url": "https://baothanhhoa.vn/video/nguoi-gieo-dong-thuan-o-vung-giao-312238.htm",
-    "source": "Báo Thanh Hóa",
-    "date": "2026-12-09",
-    "image": "assets/articles/19adac1fc969a6aedc76.webp",
     "visible": true,
     "pinned": false,
     "order": 100
@@ -80,21 +90,21 @@
     "order": 100
   },
   {
-    "title": "Nghỉ hưu, chưa nghỉ việc làng",
-    "url": "https://baothanhhoa.vn/nghi-huu-chua-nghi-viec-lang-312054.htm",
-    "source": "Báo Thanh Hóa",
-    "date": "2026-12-08",
-    "image": "assets/articles/efedcbd11dff3e4083c4.webp",
-    "visible": true,
-    "pinned": false,
-    "order": 100
-  },
-  {
     "title": "Lan tỏa mạnh mẽ những tấm gương bí thư cấp ủy xuất sắc",
     "url": "https://baothanhhoa.vn/video/lan-toa-manh-me-nhung-tam-guong-bi-thu-cap-uy-xuat-sac-312239.htm",
     "source": "Báo Thanh Hóa",
     "date": "2026-12-08",
     "image": "assets/articles/3c3473ad45c5699d0b10.webp",
+    "visible": true,
+    "pinned": false,
+    "order": 100
+  },
+  {
+    "title": "Nghỉ hưu, chưa nghỉ việc làng",
+    "url": "https://baothanhhoa.vn/nghi-huu-chua-nghi-viec-lang-312054.htm",
+    "source": "Báo Thanh Hóa",
+    "date": "2026-12-08",
+    "image": "assets/articles/efedcbd11dff3e4083c4.webp",
     "visible": true,
     "pinned": false,
     "order": 100
@@ -185,16 +195,6 @@
     "source": "Báo Thanh Hóa",
     "date": "2026-11-05",
     "image": "assets/articles/69f9f81b58394de923e9.webp",
-    "visible": true,
-    "pinned": false,
-    "order": 100
-  },
-  {
-    "title": "Bí thư chi bộ vận động người dân làm du lịch cộng đồng",
-    "url": "https://baothanhhoa.vn/bi-thu-chi-bo-van-dong-nguoi-dan-lam-du-lich-cong-dong-297086.htm",
-    "source": "Báo Thanh Hóa",
-    "date": "2026-08-06",
-    "image": "assets/articles/e166228682d1039d7e9e.webp",
     "visible": true,
     "pinned": false,
     "order": 100
