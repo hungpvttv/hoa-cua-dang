@@ -20,26 +20,6 @@
     "order": 100
   },
   {
-    "title": "Người “khơi” sức dân ở thôn Phống",
-    "url": "https://baothanhhoa.vn/video/nguoi-khoi-suc-dan-o-thon-phong-312308.htm",
-    "source": "Báo Thanh Hóa",
-    "date": "2026-12-10",
-    "image": "assets/articles/13d1973857943dc1ae65.webp",
-    "visible": true,
-    "pinned": false,
-    "order": 100
-  },
-  {
-    "title": "Người kết nối lòng dân ở vùng giáo",
-    "url": "https://baothanhhoa.vn/nguoi-ket-noi-long-dan-o-vung-giao-312273.htm",
-    "source": "Báo Thanh Hóa",
-    "date": "2026-12-10",
-    "image": "assets/articles/081af26a1f975b6ea092.webp",
-    "visible": true,
-    "pinned": false,
-    "order": 100
-  },
-  {
     "title": "Phường Đông Quang trao tặng Huân chương Bảo vệ Tổ quốc hạng Ba và Huy hiệu Đảng đợt 7/11",
     "url": "https://baothanhhoa.vn/phuong-dong-quang-trao-tang-huan-chuong-bao-ve-to-quoc-hang-ba-va-huy-hieu-dang-dot-7-11-312232.htm",
     "source": "Báo Thanh Hóa",
@@ -55,6 +35,26 @@
     "source": "Báo Thanh Hóa",
     "date": "2026-12-10",
     "image": "assets/articles/722e0331aa227208c44c.webp",
+    "visible": true,
+    "pinned": false,
+    "order": 100
+  },
+  {
+    "title": "Người kết nối lòng dân ở vùng giáo",
+    "url": "https://baothanhhoa.vn/nguoi-ket-noi-long-dan-o-vung-giao-312273.htm",
+    "source": "Báo Thanh Hóa",
+    "date": "2026-12-10",
+    "image": "assets/articles/081af26a1f975b6ea092.webp",
+    "visible": true,
+    "pinned": false,
+    "order": 100
+  },
+  {
+    "title": "Người “khơi” sức dân ở thôn Phống",
+    "url": "https://baothanhhoa.vn/video/nguoi-khoi-suc-dan-o-thon-phong-312308.htm",
+    "source": "Báo Thanh Hóa",
+    "date": "2026-12-10",
+    "image": "assets/articles/13d1973857943dc1ae65.webp",
     "visible": true,
     "pinned": false,
     "order": 100
@@ -90,21 +90,21 @@
     "order": 100
   },
   {
-    "title": "Lan tỏa mạnh mẽ những tấm gương bí thư cấp ủy xuất sắc",
-    "url": "https://baothanhhoa.vn/video/lan-toa-manh-me-nhung-tam-guong-bi-thu-cap-uy-xuat-sac-312239.htm",
-    "source": "Báo Thanh Hóa",
-    "date": "2026-12-08",
-    "image": "assets/articles/3c3473ad45c5699d0b10.webp",
-    "visible": true,
-    "pinned": false,
-    "order": 100
-  },
-  {
     "title": "Nghỉ hưu, chưa nghỉ việc làng",
     "url": "https://baothanhhoa.vn/nghi-huu-chua-nghi-viec-lang-312054.htm",
     "source": "Báo Thanh Hóa",
     "date": "2026-12-08",
     "image": "assets/articles/efedcbd11dff3e4083c4.webp",
+    "visible": true,
+    "pinned": false,
+    "order": 100
+  },
+  {
+    "title": "Lan tỏa mạnh mẽ những tấm gương bí thư cấp ủy xuất sắc",
+    "url": "https://baothanhhoa.vn/video/lan-toa-manh-me-nhung-tam-guong-bi-thu-cap-uy-xuat-sac-312239.htm",
+    "source": "Báo Thanh Hóa",
+    "date": "2026-12-08",
+    "image": "assets/articles/3c3473ad45c5699d0b10.webp",
     "visible": true,
     "pinned": false,
     "order": 100
