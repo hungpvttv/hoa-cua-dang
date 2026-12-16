@@ -1,5 +1,15 @@
 [
   {
+    "title": "Bí thư chi bộ “dân vận khéo” ở phường Bỉm Sơn",
+    "url": "https://baothanhhoa.vn/bi-thu-chi-bo-dan-van-kheo-o-phuong-bim-son-312915.htm",
+    "source": "Báo Thanh Hóa",
+    "date": "2026-12-16",
+    "image": "assets/articles/0df8fca99308c2ff7d1d.webp",
+    "visible": true,
+    "pinned": false,
+    "order": 100
+  },
+  {
     "title": "Dấu ấn người đứng đầu trong xây dựng Đảng và đổi mới giáo dục",
     "url": "https://baothanhhoa.vn/dau-an-nguoi-dung-dau-trong-xay-dung-dang-va-doi-moi-giao-duc-312772.htm",
     "source": "Báo Thanh Hóa",
@@ -30,21 +40,21 @@
     "order": 100
   },
   {
-    "title": "Gần dân, sát dân, để chăm lo cho dân",
-    "url": "https://baothanhhoa.vn/video/gan-dan-sat-dan-de-cham-lo-cho-dan-312403.htm",
-    "source": "Báo Thanh Hóa",
-    "date": "2026-12-11",
-    "image": "assets/articles/b158c3a697db50f9e391.webp",
-    "visible": true,
-    "pinned": false,
-    "order": 100
-  },
-  {
     "title": "Bí thư Chi bộ gần dân, sát cơ sở",
     "url": "https://baothanhhoa.vn/bi-thu-chi-bo-gan-dan-sat-co-so-312398.htm",
     "source": "Báo Thanh Hóa",
     "date": "2026-12-11",
     "image": "assets/articles/068ba839366e537a9eef.webp",
+    "visible": true,
+    "pinned": false,
+    "order": 100
+  },
+  {
+    "title": "Gần dân, sát dân, để chăm lo cho dân",
+    "url": "https://baothanhhoa.vn/video/gan-dan-sat-dan-de-cham-lo-cho-dan-312403.htm",
+    "source": "Báo Thanh Hóa",
+    "date": "2026-12-11",
+    "image": "assets/articles/b158c3a697db50f9e391.webp",
     "visible": true,
     "pinned": false,
     "order": 100
@@ -90,21 +100,21 @@
     "order": 100
   },
   {
-    "title": "Tôn vinh những người giữ niềm tin ở cơ sở",
-    "url": "https://baothanhhoa.vn/video/ton-vinh-nhung-nguoi-giu-niem-tin-o-co-so-312237.htm",
-    "source": "Báo Thanh Hóa",
-    "date": "2026-12-09",
-    "image": "assets/articles/8110d3b5a1534e154452.webp",
-    "visible": true,
-    "pinned": false,
-    "order": 100
-  },
-  {
     "title": "Nuôi khát vọng phát triển bằng trách nhiệm người đứng đầu cơ sở",
     "url": "https://baothanhhoa.vn/video/nuoi-khat-vong-phat-trien-bang-trach-nhiem-nguoi-dung-dau-co-so-312241.htm",
     "source": "Báo Thanh Hóa",
     "date": "2026-12-09",
     "image": "assets/articles/03f36767348becdcfc0e.webp",
+    "visible": true,
+    "pinned": false,
+    "order": 100
+  },
+  {
+    "title": "Tôn vinh những người giữ niềm tin ở cơ sở",
+    "url": "https://baothanhhoa.vn/video/ton-vinh-nhung-nguoi-giu-niem-tin-o-co-so-312237.htm",
+    "source": "Báo Thanh Hóa",
+    "date": "2026-12-09",
+    "image": "assets/articles/8110d3b5a1534e154452.webp",
     "visible": true,
     "pinned": false,
     "order": 100
@@ -185,16 +195,6 @@
     "source": "Báo Thanh Hóa",
     "date": "2026-12-06",
     "image": "assets/articles/21ff5effd034d5679d0e.webp",
-    "visible": true,
-    "pinned": false,
-    "order": 100
-  },
-  {
-    "title": "Bí thư chi bộ 9X vận động đồng bào Khơ Mú hiến đất mở đường",
-    "url": "https://baothanhhoa.vn/bi-thu-chi-bo-9x-van-dong-dong-bao-kho-mu-hien-dat-mo-duong-311665.htm",
-    "source": "Báo Thanh Hóa",
-    "date": "2026-12-06",
-    "image": "assets/articles/63a3546d732d4f2b337d.webp",
     "visible": true,
     "pinned": false,
     "order": 100
