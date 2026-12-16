@@ -90,21 +90,21 @@
     "order": 100
   },
   {
-    "title": "Nuôi khát vọng phát triển bằng trách nhiệm người đứng đầu cơ sở",
-    "url": "https://baothanhhoa.vn/video/nuoi-khat-vong-phat-trien-bang-trach-nhiem-nguoi-dung-dau-co-so-312241.htm",
-    "source": "Báo Thanh Hóa",
-    "date": "2026-12-09",
-    "image": "assets/articles/03f36767348becdcfc0e.webp",
-    "visible": true,
-    "pinned": false,
-    "order": 100
-  },
-  {
     "title": "Tôn vinh những người giữ niềm tin ở cơ sở",
     "url": "https://baothanhhoa.vn/video/ton-vinh-nhung-nguoi-giu-niem-tin-o-co-so-312237.htm",
     "source": "Báo Thanh Hóa",
     "date": "2026-12-09",
     "image": "assets/articles/8110d3b5a1534e154452.webp",
+    "visible": true,
+    "pinned": false,
+    "order": 100
+  },
+  {
+    "title": "Nuôi khát vọng phát triển bằng trách nhiệm người đứng đầu cơ sở",
+    "url": "https://baothanhhoa.vn/video/nuoi-khat-vong-phat-trien-bang-trach-nhiem-nguoi-dung-dau-co-so-312241.htm",
+    "source": "Báo Thanh Hóa",
+    "date": "2026-12-09",
+    "image": "assets/articles/03f36767348becdcfc0e.webp",
     "visible": true,
     "pinned": false,
     "order": 100
