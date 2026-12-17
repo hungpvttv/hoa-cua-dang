@@ -1,5 +1,15 @@
 [
   {
+    "title": "Giữ lời với bà con cũng là giữ uy tín cho chi bộ",
+    "url": "https://baothanhhoa.vn/giu-loi-voi-ba-con-cung-la-giu-uy-tin-cho-chi-bo-313040.htm",
+    "source": "Báo Thanh Hóa",
+    "date": "2026-12-17",
+    "image": "assets/articles/c6d451d0f84e99660d05.webp",
+    "visible": true,
+    "pinned": false,
+    "order": 100
+  },
+  {
     "title": "Bí thư chi bộ “dân vận khéo” ở phường Bỉm Sơn",
     "url": "https://baothanhhoa.vn/bi-thu-chi-bo-dan-van-kheo-o-phuong-bim-son-312915.htm",
     "source": "Báo Thanh Hóa",
@@ -80,21 +90,21 @@
     "order": 100
   },
   {
-    "title": "Phường Đông Quang trao tặng Huân chương Bảo vệ Tổ quốc hạng Ba và Huy hiệu Đảng đợt 7/11",
-    "url": "https://baothanhhoa.vn/phuong-dong-quang-trao-tang-huan-chuong-bao-ve-to-quoc-hang-ba-va-huy-hieu-dang-dot-7-11-312232.htm",
-    "source": "Báo Thanh Hóa",
-    "date": "2026-12-10",
-    "image": "assets/articles/fcd72177b847735a7d2d.webp",
-    "visible": true,
-    "pinned": false,
-    "order": 100
-  },
-  {
     "title": "Bí thư chi bộ hết lòng vì việc chung",
     "url": "https://baothanhhoa.vn/bi-thu-chi-bo-het-long-vi-viec-chung-312166.htm",
     "source": "Báo Thanh Hóa",
     "date": "2026-12-10",
     "image": "assets/articles/722e0331aa227208c44c.webp",
+    "visible": true,
+    "pinned": false,
+    "order": 100
+  },
+  {
+    "title": "Phường Đông Quang trao tặng Huân chương Bảo vệ Tổ quốc hạng Ba và Huy hiệu Đảng đợt 7/11",
+    "url": "https://baothanhhoa.vn/phuong-dong-quang-trao-tang-huan-chuong-bao-ve-to-quoc-hang-ba-va-huy-hieu-dang-dot-7-11-312232.htm",
+    "source": "Báo Thanh Hóa",
+    "date": "2026-12-10",
+    "image": "assets/articles/fcd72177b847735a7d2d.webp",
     "visible": true,
     "pinned": false,
     "order": 100
@@ -130,21 +140,21 @@
     "order": 100
   },
   {
-    "title": "Nghỉ hưu, chưa nghỉ việc làng",
-    "url": "https://baothanhhoa.vn/nghi-huu-chua-nghi-viec-lang-312054.htm",
-    "source": "Báo Thanh Hóa",
-    "date": "2026-12-08",
-    "image": "assets/articles/efedcbd11dff3e4083c4.webp",
-    "visible": true,
-    "pinned": false,
-    "order": 100
-  },
-  {
     "title": "Lan tỏa mạnh mẽ những tấm gương bí thư cấp ủy xuất sắc",
     "url": "https://baothanhhoa.vn/video/lan-toa-manh-me-nhung-tam-guong-bi-thu-cap-uy-xuat-sac-312239.htm",
     "source": "Báo Thanh Hóa",
     "date": "2026-12-08",
     "image": "assets/articles/3c3473ad45c5699d0b10.webp",
+    "visible": true,
+    "pinned": false,
+    "order": 100
+  },
+  {
+    "title": "Nghỉ hưu, chưa nghỉ việc làng",
+    "url": "https://baothanhhoa.vn/nghi-huu-chua-nghi-viec-lang-312054.htm",
+    "source": "Báo Thanh Hóa",
+    "date": "2026-12-08",
+    "image": "assets/articles/efedcbd11dff3e4083c4.webp",
     "visible": true,
     "pinned": false,
     "order": 100
@@ -185,16 +195,6 @@
     "source": "Báo Thanh Hóa",
     "date": "2026-12-08",
     "image": "assets/articles/75b04284622a1e66bfaa.webp",
-    "visible": true,
-    "pinned": false,
-    "order": 100
-  },
-  {
-    "title": "Phát huy truyền thống cách mạng, xây dựng Chi bộ Hàm Hạ tiêu biểu",
-    "url": "https://baothanhhoa.vn/phat-huy-truyen-thong-cach-mang-xay-dung-chi-bo-ham-ha-tieu-bieu-311702.htm",
-    "source": "Báo Thanh Hóa",
-    "date": "2026-12-06",
-    "image": "assets/articles/21ff5effd034d5679d0e.webp",
     "visible": true,
     "pinned": false,
     "order": 100
