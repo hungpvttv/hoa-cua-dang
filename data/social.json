@@ -86,5 +86,43 @@
     "visible": true,
     "pinned": false,
     "order": 100
+  },
+  {
+    "title": "Gần dân, sát dân, để chăm lo cho dân",
+    "url": "https://www.youtube.com/shorts/xEEo2EeFRnY",
+    "type": "YouTube Shorts",
+    "visible": true,
+    "pinned": false,
+    "order": 100
+  },
+  {
+    "title": "Bí thư Chi bộ tiên phong chuyển đổi số",
+    "url": "https://www.youtube.com/shorts/nJBaiEXJ6Yk",
+    "type": "YouTube Shorts",
+    "visible": true,
+    "pinned": false,
+    "order": 100
+  },
+  {
+    "title": " Dấu ấn người đứng đầu trong xây dựng Đảng và đổi mới giáo dục",
+    "url": "https://www.youtube.com/watch?v=LAgJMwjxRlc",
+    "type": "YouTube Video",
+    "visible": true,
+    "pinned": false,
+    "order": 100
+  },
+  {
+    "title": "Bí thư chi bộ \"dân vận khéo\" ở phường Bỉm Sơn",
+    "url": "https://www.facebook.com/reel/1687554422749053",
+    "visible": true,
+    "pinned": false,
+    "order": 100
+  },
+  {
+    "title": "Bí thư chi bộ \"dân vận khéo\" ở phường Bỉm Sơn",
+    "url": "https://www.tiktok.com/@truyenhinhthanhhoa.ttv/video/7719912850877123841",
+    "visible": true,
+    "pinned": false,
+    "order": 100
   }
 ]
