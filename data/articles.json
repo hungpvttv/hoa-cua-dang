@@ -100,6 +100,16 @@
     "order": 100
   },
   {
+    "title": "Người kết nối lòng dân ở vùng giáo",
+    "url": "https://baothanhhoa.vn/nguoi-ket-noi-long-dan-o-vung-giao-312273.htm",
+    "source": "Báo Thanh Hóa",
+    "date": "2026-12-10",
+    "image": "assets/articles/081af26a1f975b6ea092.webp",
+    "visible": true,
+    "pinned": false,
+    "order": 100
+  },
+  {
     "title": "Phường Đông Quang trao tặng Huân chương Bảo vệ Tổ quốc hạng Ba và Huy hiệu Đảng đợt 7/11",
     "url": "https://baothanhhoa.vn/phuong-dong-quang-trao-tang-huan-chuong-bao-ve-to-quoc-hang-ba-va-huy-hieu-dang-dot-7-11-312232.htm",
     "source": "Báo Thanh Hóa",
@@ -115,16 +125,6 @@
     "source": "Báo Thanh Hóa",
     "date": "2026-12-10",
     "image": "assets/articles/722e0331aa227208c44c.webp",
-    "visible": true,
-    "pinned": false,
-    "order": 100
-  },
-  {
-    "title": "Người kết nối lòng dân ở vùng giáo",
-    "url": "https://baothanhhoa.vn/nguoi-ket-noi-long-dan-o-vung-giao-312273.htm",
-    "source": "Báo Thanh Hóa",
-    "date": "2026-12-10",
-    "image": "assets/articles/081af26a1f975b6ea092.webp",
     "visible": true,
     "pinned": false,
     "order": 100
@@ -170,16 +170,6 @@
     "order": 100
   },
   {
-    "title": "Lan tỏa mạnh mẽ những tấm gương bí thư cấp ủy xuất sắc",
-    "url": "https://baothanhhoa.vn/video/lan-toa-manh-me-nhung-tam-guong-bi-thu-cap-uy-xuat-sac-312239.htm",
-    "source": "Báo Thanh Hóa",
-    "date": "2026-12-08",
-    "image": "assets/articles/3c3473ad45c5699d0b10.webp",
-    "visible": true,
-    "pinned": false,
-    "order": 100
-  },
-  {
     "title": "Người Bí thư Chi bộ hết lòng vì việc chung",
     "url": "https://baothanhhoa.vn/video/nguoi-bi-thu-chi-bo-het-long-vi-viec-chung-312243.htm",
     "source": "Báo Thanh Hóa",
@@ -195,6 +185,16 @@
     "source": "Báo Thanh Hóa",
     "date": "2026-12-08",
     "image": "assets/articles/e5875854cbb330c10763.webp",
+    "visible": true,
+    "pinned": false,
+    "order": 100
+  },
+  {
+    "title": "Lan tỏa mạnh mẽ những tấm gương bí thư cấp ủy xuất sắc",
+    "url": "https://baothanhhoa.vn/video/lan-toa-manh-me-nhung-tam-guong-bi-thu-cap-uy-xuat-sac-312239.htm",
+    "source": "Báo Thanh Hóa",
+    "date": "2026-12-08",
+    "image": "assets/articles/3c3473ad45c5699d0b10.webp",
     "visible": true,
     "pinned": false,
     "order": 100
