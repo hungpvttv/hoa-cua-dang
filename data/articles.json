@@ -1,5 +1,15 @@
 [
   {
+    "title": "Nữ bí thư chi bộ 9X",
+    "url": "https://baothanhhoa.vn/nu-bi-thu-chi-bo-9x-313177.htm",
+    "source": "Báo Thanh Hóa",
+    "date": "2026-12-18",
+    "image": "assets/articles/0179aa38bfa84ba82e8d.webp",
+    "visible": true,
+    "pinned": false,
+    "order": 100
+  },
+  {
     "title": "Giữ lời với bà con cũng là giữ uy tín cho chi bộ",
     "url": "https://baothanhhoa.vn/giu-loi-voi-ba-con-cung-la-giu-uy-tin-cho-chi-bo-313040.htm",
     "source": "Báo Thanh Hóa",
@@ -90,21 +100,21 @@
     "order": 100
   },
   {
-    "title": "Phường Đông Quang trao tặng Huân chương Bảo vệ Tổ quốc hạng Ba và Huy hiệu Đảng đợt 7/11",
-    "url": "https://baothanhhoa.vn/phuong-dong-quang-trao-tang-huan-chuong-bao-ve-to-quoc-hang-ba-va-huy-hieu-dang-dot-7-11-312232.htm",
-    "source": "Báo Thanh Hóa",
-    "date": "2026-12-10",
-    "image": "assets/articles/fcd72177b847735a7d2d.webp",
-    "visible": true,
-    "pinned": false,
-    "order": 100
-  },
-  {
     "title": "Người kết nối lòng dân ở vùng giáo",
     "url": "https://baothanhhoa.vn/nguoi-ket-noi-long-dan-o-vung-giao-312273.htm",
     "source": "Báo Thanh Hóa",
     "date": "2026-12-10",
     "image": "assets/articles/081af26a1f975b6ea092.webp",
+    "visible": true,
+    "pinned": false,
+    "order": 100
+  },
+  {
+    "title": "Phường Đông Quang trao tặng Huân chương Bảo vệ Tổ quốc hạng Ba và Huy hiệu Đảng đợt 7/11",
+    "url": "https://baothanhhoa.vn/phuong-dong-quang-trao-tang-huan-chuong-bao-ve-to-quoc-hang-ba-va-huy-hieu-dang-dot-7-11-312232.htm",
+    "source": "Báo Thanh Hóa",
+    "date": "2026-12-10",
+    "image": "assets/articles/fcd72177b847735a7d2d.webp",
     "visible": true,
     "pinned": false,
     "order": 100
@@ -185,16 +195,6 @@
     "source": "Báo Thanh Hóa",
     "date": "2026-12-08",
     "image": "assets/articles/e5875854cbb330c10763.webp",
-    "visible": true,
-    "pinned": false,
-    "order": 100
-  },
-  {
-    "title": "Nữ bí thư chi bộ tiên phong trong công tác chuyển đổi số",
-    "url": "https://baothanhhoa.vn/nu-bi-thu-chi-bo-tien-phong-trong-cong-tac-chuyen-doi-so-311832.htm",
-    "source": "Báo Thanh Hóa",
-    "date": "2026-12-08",
-    "image": "assets/articles/312a4d7ff254fce48341.webp",
     "visible": true,
     "pinned": false,
     "order": 100
