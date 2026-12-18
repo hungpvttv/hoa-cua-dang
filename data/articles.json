@@ -1,5 +1,15 @@
 [
   {
+    "title": "Bản lĩnh trên trận tuyến an ninh kinh tế",
+    "url": "https://baothanhhoa.vn/ban-linh-tren-tran-tuyen-an-ninh-kinh-te-313323.htm",
+    "source": "Báo Thanh Hóa",
+    "date": "2026-12-19",
+    "image": "assets/articles/89f90a92bab4263a2841.webp",
+    "visible": true,
+    "pinned": false,
+    "order": 100
+  },
+  {
     "title": "Nữ bí thư chi bộ 9X",
     "url": "https://baothanhhoa.vn/nu-bi-thu-chi-bo-9x-313177.htm",
     "source": "Báo Thanh Hóa",
@@ -20,21 +30,21 @@
     "order": 100
   },
   {
-    "title": "Chuyện về Bí thư chi bộ “dân vận khéo” ở phường Bỉm Sơn",
-    "url": "https://baothanhhoa.vn/video/chuyen-ve-bi-thu-chi-bo-dan-van-kheo-o-phuong-bim-son-313104.htm",
-    "source": "Báo Thanh Hóa",
-    "date": "2026-12-16",
-    "image": "assets/articles/ca5362d6a62d128a7fe9.webp",
-    "visible": true,
-    "pinned": false,
-    "order": 100
-  },
-  {
     "title": "Bí thư chi bộ “dân vận khéo” ở phường Bỉm Sơn",
     "url": "https://baothanhhoa.vn/bi-thu-chi-bo-dan-van-kheo-o-phuong-bim-son-312915.htm",
     "source": "Báo Thanh Hóa",
     "date": "2026-12-16",
     "image": "assets/articles/0df8fca99308c2ff7d1d.webp",
+    "visible": true,
+    "pinned": false,
+    "order": 100
+  },
+  {
+    "title": "Chuyện về Bí thư chi bộ “dân vận khéo” ở phường Bỉm Sơn",
+    "url": "https://baothanhhoa.vn/video/chuyen-ve-bi-thu-chi-bo-dan-van-kheo-o-phuong-bim-son-313104.htm",
+    "source": "Báo Thanh Hóa",
+    "date": "2026-12-16",
+    "image": "assets/articles/ca5362d6a62d128a7fe9.webp",
     "visible": true,
     "pinned": false,
     "order": 100
@@ -170,31 +180,21 @@
     "order": 100
   },
   {
-    "title": "Người Bí thư Chi bộ hết lòng vì việc chung",
-    "url": "https://baothanhhoa.vn/video/nguoi-bi-thu-chi-bo-het-long-vi-viec-chung-312243.htm",
-    "source": "Báo Thanh Hóa",
-    "date": "2026-12-08",
-    "image": "assets/articles/b399e07be23ebb1d73ae.webp",
-    "visible": true,
-    "pinned": false,
-    "order": 100
-  },
-  {
-    "title": "Lan tỏa mạnh mẽ những tấm gương bí thư cấp ủy xuất sắc",
-    "url": "https://baothanhhoa.vn/lan-toa-manh-me-nhung-tam-guong-bi-thu-cap-uy-xuat-sac-311902.htm",
-    "source": "Báo Thanh Hóa",
-    "date": "2026-12-08",
-    "image": "assets/articles/e5875854cbb330c10763.webp",
-    "visible": true,
-    "pinned": false,
-    "order": 100
-  },
-  {
     "title": "Lan tỏa mạnh mẽ những tấm gương bí thư cấp ủy xuất sắc",
     "url": "https://baothanhhoa.vn/video/lan-toa-manh-me-nhung-tam-guong-bi-thu-cap-uy-xuat-sac-312239.htm",
     "source": "Báo Thanh Hóa",
     "date": "2026-12-08",
     "image": "assets/articles/3c3473ad45c5699d0b10.webp",
+    "visible": true,
+    "pinned": false,
+    "order": 100
+  },
+  {
+    "title": "Người Bí thư Chi bộ hết lòng vì việc chung",
+    "url": "https://baothanhhoa.vn/video/nguoi-bi-thu-chi-bo-het-long-vi-viec-chung-312243.htm",
+    "source": "Báo Thanh Hóa",
+    "date": "2026-12-08",
+    "image": "assets/articles/b399e07be23ebb1d73ae.webp",
     "visible": true,
     "pinned": false,
     "order": 100
