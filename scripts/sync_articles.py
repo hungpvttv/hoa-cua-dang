@@ -4,6 +4,8 @@ from urllib.parse import urljoin,urlparse
 from datetime import datetime
 from concurrent.futures import ThreadPoolExecutor,as_completed
 import requests
+from requests.adapters import HTTPAdapter
+from urllib3.util.retry import Retry
 from bs4 import BeautifulSoup
 
 ROOT=Path(__file__).resolve().parents[1]
@@ -11,7 +13,26 @@ SITE=ROOT/"data/site.json"
 OUT=ROOT/"data/articles.json"
 IMAGE_DIR=ROOT/"assets/articles"
 S=requests.Session()
-S.headers.update({"User-Agent":"Mozilla/5.0 (compatible; HoaCuaDangBot/1.0)","Accept-Language":"vi-VN,vi;q=0.9"})
+S.headers.update({
+    "User-Agent":"Mozilla/5.0 (compatible; HoaCuaDangBot/1.0)",
+    "Accept":"text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
+    "Accept-Language":"vi-VN,vi;q=0.9,en;q=0.8",
+})
+# The source occasionally resets TLS connections from GitHub-hosted runners.
+# Retry transient connection errors and common rate/server responses.
+RETRY_POLICY=Retry(
+    total=6,
+    connect=6,
+    read=4,
+    status=4,
+    backoff_factor=2,
+    status_forcelist=(429,500,502,503,504),
+    allowed_methods=frozenset(["GET","HEAD"]),
+    respect_retry_after_header=True,
+)
+ADAPTER=HTTPAdapter(max_retries=RETRY_POLICY,pool_connections=10,pool_maxsize=10)
+S.mount("https://",ADAPTER)
+S.mount("http://",ADAPTER)
 
 def load(p,d):
     try:return json.loads(p.read_text(encoding="utf-8"))
