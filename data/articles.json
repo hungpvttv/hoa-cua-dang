@@ -1,20 +1,20 @@
 [
   {
-    "title": "Người “giữ lửa” đoàn kết ở Tổ dân phố Liên Minh",
-    "url": "https://baothanhhoa.vn/video/nguoi-giu-lua-doan-ket-o-to-dan-pho-lien-minh-313816.htm",
+    "title": "Thầy giáo với hành trình vận động hiến đất dựng trường",
+    "url": "https://baothanhhoa.vn/thay-giao-voi-hanh-trinh-van-dong-hien-dat-dung-truong-313875.htm",
     "source": "Báo Thanh Hóa",
-    "date": "2026-12-22",
-    "image": "assets/articles/3f6498d8296b5b7613fd.webp",
+    "date": "2026-12-23",
+    "image": "assets/articles/593cf5dba1550b0fcbbf.webp",
     "visible": true,
     "pinned": false,
     "order": 100
   },
   {
-    "title": "Tự học và đổi mới để làm tốt vai trò người đứng đầu chi bộ",
-    "url": "https://baothanhhoa.vn/tu-hoc-va-doi-moi-de-lam-tot-vai-tro-nguoi-dung-dau-chi-bo-313597.htm",
+    "title": "Người “giữ lửa” đoàn kết ở Tổ dân phố Liên Minh",
+    "url": "https://baothanhhoa.vn/video/nguoi-giu-lua-doan-ket-o-to-dan-pho-lien-minh-313816.htm",
     "source": "Báo Thanh Hóa",
-    "date": "2026-12-21",
-    "image": "assets/articles/77f82878a3c669d40120.webp",
+    "date": "2026-12-22",
+    "image": "assets/articles/3f6498d8296b5b7613fd.webp",
     "visible": true,
     "pinned": false,
     "order": 100
@@ -27,6 +27,16 @@
     "image": "assets/articles/eeb65cb851ddda85f09a.webp",
     "visible": true,
     "pinned": true,
+    "order": 100
+  },
+  {
+    "title": "Tự học và đổi mới để làm tốt vai trò người đứng đầu chi bộ",
+    "url": "https://baothanhhoa.vn/tu-hoc-va-doi-moi-de-lam-tot-vai-tro-nguoi-dung-dau-chi-bo-313597.htm",
+    "source": "Báo Thanh Hóa",
+    "date": "2026-12-21",
+    "image": "assets/articles/77f82878a3c669d40120.webp",
+    "visible": true,
+    "pinned": false,
     "order": 100
   },
   {
@@ -130,21 +140,21 @@
     "order": 100
   },
   {
-    "title": "Bí thư Chi bộ gần dân, sát cơ sở",
-    "url": "https://baothanhhoa.vn/bi-thu-chi-bo-gan-dan-sat-co-so-312398.htm",
-    "source": "Báo Thanh Hóa",
-    "date": "2026-12-11",
-    "image": "assets/articles/068ba839366e537a9eef.webp",
-    "visible": true,
-    "pinned": false,
-    "order": 100
-  },
-  {
     "title": "Gần dân, sát dân, để chăm lo cho dân",
     "url": "https://baothanhhoa.vn/video/gan-dan-sat-dan-de-cham-lo-cho-dan-312403.htm",
     "source": "Báo Thanh Hóa",
     "date": "2026-12-11",
     "image": "assets/articles/b158c3a697db50f9e391.webp",
+    "visible": true,
+    "pinned": false,
+    "order": 100
+  },
+  {
+    "title": "Bí thư Chi bộ gần dân, sát cơ sở",
+    "url": "https://baothanhhoa.vn/bi-thu-chi-bo-gan-dan-sat-co-so-312398.htm",
+    "source": "Báo Thanh Hóa",
+    "date": "2026-12-11",
+    "image": "assets/articles/068ba839366e537a9eef.webp",
     "visible": true,
     "pinned": false,
     "order": 100
@@ -185,16 +195,6 @@
     "source": "Báo Thanh Hóa",
     "date": "2026-12-10",
     "image": "assets/articles/722e0331aa227208c44c.webp",
-    "visible": true,
-    "pinned": false,
-    "order": 100
-  },
-  {
-    "title": "Nuôi khát vọng phát triển bằng trách nhiệm người đứng đầu cơ sở",
-    "url": "https://baothanhhoa.vn/video/nuoi-khat-vong-phat-trien-bang-trach-nhiem-nguoi-dung-dau-co-so-312241.htm",
-    "source": "Báo Thanh Hóa",
-    "date": "2026-12-09",
-    "image": "assets/articles/03f36767348becdcfc0e.webp",
     "visible": true,
     "pinned": false,
     "order": 100
