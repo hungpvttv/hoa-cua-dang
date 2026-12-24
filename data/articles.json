@@ -1,5 +1,15 @@
 [
   {
+    "title": "Người bí thư chi bộ vun đắp lòng dân",
+    "url": "https://baothanhhoa.vn/nguoi-bi-thu-chi-bo-vun-dap-long-dan-314033.htm",
+    "source": "Báo Thanh Hóa",
+    "date": "2026-12-24",
+    "image": "assets/articles/0a4afd711e186bbdede4.webp",
+    "visible": true,
+    "pinned": false,
+    "order": 100
+  },
+  {
     "title": "Nữ hiệu trưởng tận tâm với sự nghiệp giáo dục mầm non",
     "url": "https://baothanhhoa.vn/video/nu-hieu-truong-tan-tam-voi-su-nghiep-giao-duc-mam-non-314050.htm",
     "source": "Báo Thanh Hóa",
@@ -30,16 +40,6 @@
     "order": 100
   },
   {
-    "title": "Tự học và đổi mới để làm tốt vai trò người đứng đầu chi bộ",
-    "url": "https://baothanhhoa.vn/tu-hoc-va-doi-moi-de-lam-tot-vai-tro-nguoi-dung-dau-chi-bo-313597.htm",
-    "source": "Báo Thanh Hóa",
-    "date": "2026-12-21",
-    "image": "assets/articles/77f82878a3c669d40120.webp",
-    "visible": true,
-    "pinned": false,
-    "order": 100
-  },
-  {
     "title": "[E-Magazine] - Những người “truyền lửa” ở cơ sở",
     "url": "https://baothanhhoa.vn/e-magazine-nhung-nguoi-truyen-lua-o-co-so-313291.htm",
     "source": "Báo Thanh Hóa",
@@ -47,6 +47,16 @@
     "image": "assets/articles/eeb65cb851ddda85f09a.webp",
     "visible": true,
     "pinned": true,
+    "order": 100
+  },
+  {
+    "title": "Tự học và đổi mới để làm tốt vai trò người đứng đầu chi bộ",
+    "url": "https://baothanhhoa.vn/tu-hoc-va-doi-moi-de-lam-tot-vai-tro-nguoi-dung-dau-chi-bo-313597.htm",
+    "source": "Báo Thanh Hóa",
+    "date": "2026-12-21",
+    "image": "assets/articles/77f82878a3c669d40120.webp",
+    "visible": true,
+    "pinned": false,
     "order": 100
   },
   {
@@ -185,16 +195,6 @@
     "source": "Báo Thanh Hóa",
     "date": "2026-12-10",
     "image": "assets/articles/081af26a1f975b6ea092.webp",
-    "visible": true,
-    "pinned": false,
-    "order": 100
-  },
-  {
-    "title": "Phường Đông Quang trao tặng Huân chương Bảo vệ Tổ quốc hạng Ba và Huy hiệu Đảng đợt 7/11",
-    "url": "https://baothanhhoa.vn/phuong-dong-quang-trao-tang-huan-chuong-bao-ve-to-quoc-hang-ba-va-huy-hieu-dang-dot-7-11-312232.htm",
-    "source": "Báo Thanh Hóa",
-    "date": "2026-12-10",
-    "image": "assets/articles/fcd72177b847735a7d2d.webp",
     "visible": true,
     "pinned": false,
     "order": 100
