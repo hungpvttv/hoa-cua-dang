@@ -1,5 +1,15 @@
 [
   {
+    "title": "Lấy người lao động làm trung tâm",
+    "url": "https://baothanhhoa.vn/lay-nguoi-lao-dong-lam-trung-tam-314335.htm",
+    "source": "Báo Thanh Hóa",
+    "date": "2026-12-26",
+    "image": "assets/articles/5eafd72d57fa3e4cde0d.webp",
+    "visible": true,
+    "pinned": false,
+    "order": 100
+  },
+  {
     "title": "Người bí thư hết lòng vì sự nghiệp trồng người",
     "url": "https://baothanhhoa.vn/nguoi-bi-thu-het-long-vi-su-nghiep-trong-nguoi-314189.htm",
     "source": "Báo Thanh Hóa",
@@ -20,21 +30,21 @@
     "order": 100
   },
   {
-    "title": "Nữ hiệu trưởng tận tâm với sự nghiệp giáo dục mầm non",
-    "url": "https://baothanhhoa.vn/video/nu-hieu-truong-tan-tam-voi-su-nghiep-giao-duc-mam-non-314050.htm",
-    "source": "Báo Thanh Hóa",
-    "date": "2026-12-23",
-    "image": "assets/articles/dbc5e8d7675680258f2b.webp",
-    "visible": true,
-    "pinned": false,
-    "order": 100
-  },
-  {
     "title": "Thầy giáo với hành trình vận động hiến đất dựng trường",
     "url": "https://baothanhhoa.vn/thay-giao-voi-hanh-trinh-van-dong-hien-dat-dung-truong-313875.htm",
     "source": "Báo Thanh Hóa",
     "date": "2026-12-23",
     "image": "assets/articles/593cf5dba1550b0fcbbf.webp",
+    "visible": true,
+    "pinned": false,
+    "order": 100
+  },
+  {
+    "title": "Nữ hiệu trưởng tận tâm với sự nghiệp giáo dục mầm non",
+    "url": "https://baothanhhoa.vn/video/nu-hieu-truong-tan-tam-voi-su-nghiep-giao-duc-mam-non-314050.htm",
+    "source": "Báo Thanh Hóa",
+    "date": "2026-12-23",
+    "image": "assets/articles/dbc5e8d7675680258f2b.webp",
     "visible": true,
     "pinned": false,
     "order": 100
@@ -185,16 +195,6 @@
     "source": "Báo Thanh Hóa",
     "date": "2026-12-11",
     "image": "assets/articles/b158c3a697db50f9e391.webp",
-    "visible": true,
-    "pinned": false,
-    "order": 100
-  },
-  {
-    "title": "Người “khơi” sức dân ở thôn Phống",
-    "url": "https://baothanhhoa.vn/video/nguoi-khoi-suc-dan-o-thon-phong-312308.htm",
-    "source": "Báo Thanh Hóa",
-    "date": "2026-12-10",
-    "image": "assets/articles/13d1973857943dc1ae65.webp",
     "visible": true,
     "pinned": false,
     "order": 100
