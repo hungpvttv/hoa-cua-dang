@@ -1,20 +1,20 @@
 [
   {
-    "title": "Bí thư chi bộ tận tâm với y tế cơ sở",
-    "url": "https://baothanhhoa.vn/bi-thu-chi-bo-tan-tam-voi-y-te-co-so-314488.htm",
-    "source": "Báo Thanh Hóa",
-    "date": "2026-12-27",
-    "image": "assets/articles/def238f8e8a20a7898b1.webp",
-    "visible": true,
-    "pinned": false,
-    "order": 100
-  },
-  {
     "title": "Bí thư chi bộ gần dân, khơi dậy sức dân",
     "url": "https://baothanhhoa.vn/bi-thu-chi-bo-gan-dan-khoi-day-suc-dan-314463.htm",
     "source": "Báo Thanh Hóa",
     "date": "2026-12-27",
     "image": "assets/articles/e407f4449ca73e60ef92.webp",
+    "visible": true,
+    "pinned": false,
+    "order": 100
+  },
+  {
+    "title": "Bí thư chi bộ tận tâm với y tế cơ sở",
+    "url": "https://baothanhhoa.vn/bi-thu-chi-bo-tan-tam-voi-y-te-co-so-314488.htm",
+    "source": "Báo Thanh Hóa",
+    "date": "2026-12-27",
+    "image": "assets/articles/def238f8e8a20a7898b1.webp",
     "visible": true,
     "pinned": false,
     "order": 100
