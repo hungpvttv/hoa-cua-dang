@@ -1,5 +1,15 @@
 [
   {
+    "title": "Bí thư Chi bộ vận động hiến đất xây trường",
+    "url": "https://baothanhhoa.vn/bi-thu-chi-bo-van-dong-hien-dat-xay-truong-314831.htm",
+    "source": "Báo Thanh Hóa",
+    "date": "2026-12-30",
+    "image": "assets/articles/4d3723531f4e848c2e0b.webp",
+    "visible": true,
+    "pinned": false,
+    "order": 100
+  },
+  {
     "title": "Hai vai trọng trách - một tấm lòng",
     "url": "https://baothanhhoa.vn/hai-vai-trong-trach-mot-tam-long-314818.htm",
     "source": "Báo Thanh Hóa",
@@ -10,11 +20,11 @@
     "order": 100
   },
   {
-    "title": "Bí thư Chi bộ vận động hiến đất xây trường",
-    "url": "https://baothanhhoa.vn/bi-thu-chi-bo-van-dong-hien-dat-xay-truong-314831.htm",
+    "title": "Nhân lên sức mạnh từ lòng dân",
+    "url": "https://baothanhhoa.vn/nhan-len-suc-manh-tu-long-dan-314994.htm",
     "source": "Báo Thanh Hóa",
     "date": "2026-12-30",
-    "image": "assets/articles/4d3723531f4e848c2e0b.webp",
+    "image": "assets/articles/6e2aad1232253da664d1.webp",
     "visible": true,
     "pinned": false,
     "order": 100
@@ -120,16 +130,6 @@
     "order": 100
   },
   {
-    "title": "Tự học và đổi mới để làm tốt vai trò người đứng đầu chi bộ",
-    "url": "https://baothanhhoa.vn/tu-hoc-va-doi-moi-de-lam-tot-vai-tro-nguoi-dung-dau-chi-bo-313597.htm",
-    "source": "Báo Thanh Hóa",
-    "date": "2026-12-21",
-    "image": "assets/articles/77f82878a3c669d40120.webp",
-    "visible": true,
-    "pinned": false,
-    "order": 100
-  },
-  {
     "title": "[E-Magazine] - Những người “truyền lửa” ở cơ sở",
     "url": "https://baothanhhoa.vn/e-magazine-nhung-nguoi-truyen-lua-o-co-so-313291.htm",
     "source": "Báo Thanh Hóa",
@@ -137,6 +137,16 @@
     "image": "assets/articles/eeb65cb851ddda85f09a.webp",
     "visible": true,
     "pinned": true,
+    "order": 100
+  },
+  {
+    "title": "Tự học và đổi mới để làm tốt vai trò người đứng đầu chi bộ",
+    "url": "https://baothanhhoa.vn/tu-hoc-va-doi-moi-de-lam-tot-vai-tro-nguoi-dung-dau-chi-bo-313597.htm",
+    "source": "Báo Thanh Hóa",
+    "date": "2026-12-21",
+    "image": "assets/articles/77f82878a3c669d40120.webp",
+    "visible": true,
+    "pinned": false,
     "order": 100
   },
   {
@@ -185,16 +195,6 @@
     "source": "Báo Thanh Hóa",
     "date": "2026-12-16",
     "image": "assets/articles/0df8fca99308c2ff7d1d.webp",
-    "visible": true,
-    "pinned": false,
-    "order": 100
-  },
-  {
-    "title": "Dấu ấn người đứng đầu trong xây dựng Đảng và đổi mới giáo dục",
-    "url": "https://baothanhhoa.vn/video/dau-an-nguoi-dung-dau-trong-xay-dung-dang-va-doi-moi-giao-duc-313614.htm",
-    "source": "Báo Thanh Hóa",
-    "date": "2026-12-15",
-    "image": "assets/articles/8a5354d8b1586b7e5e04.webp",
     "visible": true,
     "pinned": false,
     "order": 100
