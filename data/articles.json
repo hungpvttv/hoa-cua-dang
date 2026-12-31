@@ -1,20 +1,20 @@
 [
   {
-    "title": "Bí thư Chi bộ vận động hiến đất xây trường",
-    "url": "https://baothanhhoa.vn/bi-thu-chi-bo-van-dong-hien-dat-xay-truong-314831.htm",
-    "source": "Báo Thanh Hóa",
-    "date": "2026-12-30",
-    "image": "assets/articles/4d3723531f4e848c2e0b.webp",
-    "visible": true,
-    "pinned": false,
-    "order": 100
-  },
-  {
     "title": "Nhân lên sức mạnh từ lòng dân",
     "url": "https://baothanhhoa.vn/nhan-len-suc-manh-tu-long-dan-314994.htm",
     "source": "Báo Thanh Hóa",
     "date": "2026-12-30",
     "image": "assets/articles/6e2aad1232253da664d1.webp",
+    "visible": true,
+    "pinned": false,
+    "order": 100
+  },
+  {
+    "title": "Bí thư Chi bộ vận động hiến đất xây trường",
+    "url": "https://baothanhhoa.vn/bi-thu-chi-bo-van-dong-hien-dat-xay-truong-314831.htm",
+    "source": "Báo Thanh Hóa",
+    "date": "2026-12-30",
+    "image": "assets/articles/4d3723531f4e848c2e0b.webp",
     "visible": true,
     "pinned": false,
     "order": 100
